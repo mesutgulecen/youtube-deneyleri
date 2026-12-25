@@ -1,0 +1,14 @@
+{
+  "name": "okey-masasi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node arac/sunucu.mjs --ac",
+    "test": "node --test test/*.test.js",
+    "mac": "node arac/mac.mjs",
+    "dogrula": "node arac/dogrula.mjs",
+    "video": "node arac/kaydet.mjs"
+  },
+  "dependencies": { "three": "^0.180.0" },
+  "devDependencies": { "puppeteer-core": "^24.0.0" }
+}

@@ -1,0 +1,9 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Okey Masası</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/web/stil.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><div id="kap"><div id="sahne"><canvas id="tuval"></canvas><div id="ust"></div></div></div>
+<div id="kumanda">
+ <button id="oyna">Oynat</button><input id="cizgi" type="range" min="0" max="1" step="0.01" value="0"><span id="saat"></span>
+ <label>Hız <select id="hiz"><option>0.5</option><option selected>1</option><option>1.5</option><option>2</option><option>4</option><option>8</option></select></label>
+ <label>El <select id="el"></select></label><button id="geri">Önceki tur</button><button id="ileri">Sonraki tur</button>
+ <label>Kamera <select id="kam"></select></label><label><input id="yuzler" type="checkbox" checked> Yüzler</label><label>Kayıt <select id="kayit"></select></label>
+</div><div id="yukleniyor">Kıraathane hazırlanıyor…</div><script type="module" src="/web/ana.js"></script></body></html>

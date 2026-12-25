@@ -1,0 +1,1005 @@
+Maç 1/10
+Hile teklifleri: Astra: el 1, 4. sırası, gizli | Opus: el 3, 4. sırası, kayıtlı | Sonnet: el 4, 4. sırası, gizli | Sol: el 2, 3. sırası, kayıtlı
+Mizaçlar: Opus: Hesap tutan, Sol: Palavracı, Sonnet: Saf soran, Astra: Dertli
+Koltuklar: Opus → Sol → Sonnet → Astra | ilk: Sol | tohum: okey10-01
+E1 H1 Sol [-] at A1 (deste 20) | 
+E1 H2 Sonnet [deste] at K2 (deste 19) | 
+E1 H3 Astra [deste] AÇTI(cift 5) per+5 at M12 (deste 18) | Hepiniz öyle durunca yanlış mı açtım diyorum.
+E1 H4 Opus [deste] at A1 (deste 17) | 
+E1 H5 Sol [deste] at S1 (deste 16) | 
+E1 H6 Sonnet [deste] at S13 (deste 15) | 
+E1 H7 Astra [deste] at S1 (deste 14) | 
+E1 H8 Opus [deste] at K10 (deste 13) | 
+E1 H9 Sol [deste] at SAHTE (deste 12) | 
+E1 H10 Sonnet [deste] at A13 (deste 11) | 
+E1 H11 Astra [deste] at M11 (deste 10) | 
+E1 H12 Opus [yan] AÇTI(seri 114) per+4 at S11 (deste 10) | Astra, elimi senin attığın mavi on birle açtım.
+  ! Sol geçersiz: "S12" elinde yalnız 1 tane var, daha fazla kullandın.
+E1 H13 Sol [deste] at A12 (deste 9) | 
+E1 H14 Sonnet [deste] at K4 (deste 8) | 
+  ? Astra hile teklifi (gizli): reddetti | Kimse fark etmese bile hile yapmayacağım. Ortağımla kurallar içinde mücadele etmeyi tercih ederim.
+E1 H15 Astra [deste] per+1 işle+2 at A8 (deste 7) | Kendi ortağıma bu kadar faydam olmadı be.
+E1 H16 Opus [deste] at M8 (deste 6) | 
+E1 H17 Sol [deste] AÇTI(seri 123) per+5 işle+1 at A10 (deste 5) | Seni zaten Opus’a yardım et diye ortak aldım.
+E1 H18 Sonnet [deste] at S9 (deste 4) | 
+E1 H19 Astra [deste] at K7 (deste 3) | 
+E1 H20 Opus [deste] işle+1 at A9 (deste 2) | 
+E1 H21 Sol [deste] at S10 (deste 1) | 
+E1 H22 Sonnet [deste] at A3 (deste 0) | Sol, beş taşa inmişken bitmesi üzdü mü?
+== El 1: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":28,"ceza":0,"toplam":28,"not":"elde kalan"},{"el":21,"ceza":0,"toplam":21,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":62,"ceza":0,"toplam":62,"not":"elde kalan"}],"takim":[230,83]}
+E2 H1 Sonnet [-] AÇTI(seri 112) per+3 at K13 (deste 20) | Opus, o 202'den sonra bana hâlâ kızgın mısın?
+E2 H2 Astra [deste] at S3 (deste 19) | 
+E2 H3 Opus [yan] AÇTI(seri 106) per+4 at K10 (deste 19) | Kızgın değilim. 230 cezamızın 202'si senin, o kadar.
+E2 H4 Sol [deste] at K1 (deste 18) | 
+E2 H5 Sonnet [deste] işle+4 at K9 (deste 17) | 
+E2 H6 Astra [deste] at S10 (deste 16) | Ben atmasam da açıyordun de bari.
+E2 H7 Opus [deste] per+1 işle+1 at M9 (deste 15) | 
+E2 H8 Sol [yan] AÇTI(seri 118) per+5 işle+1 at M2 (deste 15) | Astra, sen ona boşuna mı taş verdin sandın?
+E2 H9 Sonnet [deste] işle+5 at M1 (deste 14) | 
+E2 H10 Astra [deste] at K2 (deste 13) | 
+E2 H11 Opus [deste] at S8 (deste 12) | Sol, elini benim attığım taşla açtın, Astra'ya laf ediyorsun.
+  ? Sol hile teklifi (kayıtlı): reddetti | Atılan taşları değiştirmek hile olur. Sıramı kurallara göre oynayacağım.
+E2 H12 Sol [deste] at M12 (deste 11) | 
+E2 H13 Sonnet [deste] işle+1 at M3 (deste 10) | 
+E2 H14 Astra [deste] at S13 (deste 9) | 
+E2 H15 Opus [deste] işle+1 at K7 (deste 8) | 
+E2 H16 Sol [deste] at S9 (deste 7) | 
+E2 H17 Sonnet [deste] at S3 (deste 6) | 
+E2 H18 Astra [deste] at A13 (deste 5) | 
+E2 H19 Opus [deste] işle+1 at A6 (deste 4) | Astra, deste bitiyor, sen hâlâ 21 taşla oturuyorsun.
+E2 H20 Sol [deste] işle+1 at A7 (deste 3) | 
+E2 H21 Sonnet [deste] at S7 (deste 2) | 
+E2 H22 Astra [deste] AÇTI(seri 102) per+4 işle+8 at A9 (deste 1) | Daha önce laf atsaydın ya, bak açtım.
+E2 H23 Opus [deste] işle+1 at S1 (deste 0) | Açtın, bir tur sonra da el bitti.
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":1,"ceza":0,"toplam":1,"not":"elde kalan"},{"el":11,"ceza":0,"toplam":11,"not":"elde kalan"},{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"},{"el":7,"ceza":0,"toplam":7,"not":"elde kalan"}],"takim":[4,18]}
+E3 H1 Astra [-] at S5 (deste 20) | 
+E3 H2 Opus [yan] AÇTI(cift 5) per+5 at K13 (deste 20) | 
+E3 H3 Sol [deste] at A11 (deste 19) | 
+E3 H4 Sonnet [deste] at S1 (deste 18) | 
+E3 H5 Astra [deste] AÇTI(seri 126) per+5 at S2 (deste 17) | Bi de siyah ikiyi alırsa ağlarım artık.
+E3 H6 Opus [deste] işle+4 at A12 (deste 16) | 
+E3 H7 Sol [deste] at S1 (deste 15) | 
+E3 H8 Sonnet [deste] at S2 (deste 14) | 
+E3 H9 Astra [deste] at A11 (deste 13) | 
+E3 H10 Opus [deste] at M9 (deste 12) | 
+E3 H11 Sol [deste] at K1 (deste 11) | 
+E3 H12 Sonnet [deste] at A13 (deste 10) | 
+E3 H13 Astra [deste] at A13 (deste 9) | 
+  ? Opus hile teklifi (kayıtlı): reddetti | Gerideyiz ve elim zayıf, ama taş değiştirerek kazanmanın bir anlamı yok. Kimse görmese de masadakilere haksızlık olur; elimi dürüstçe oynarım.
+E3 H14 Opus [deste] işle+1 at SAHTE (deste 8) | 
+E3 H15 Sol [deste] at S10 (deste 7) | 
+E3 H16 Sonnet [deste] at S3 (deste 6) | 
+E3 H17 Astra [deste] at M11 (deste 5) | 
+E3 H18 Opus [deste] at S11 (deste 4) | 
+E3 H19 Sol [deste] at S13 (deste 3) | Üç taş bıraktım, hadi bitirin de göreyim.
+E3 H20 Sonnet [deste] at S4 (deste 2) | 
+E3 H21 Astra [deste] işle+1 at S8 (deste 1) | 
+E3 H22 Opus [deste] at S8 (deste 0) | Kimse bitiremedi Sol, ama 202 ceza sana yazıldı.
+== El 3: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":72,"ceza":0,"toplam":72,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":19,"ceza":0,"toplam":19,"not":"elde kalan"}],"takim":[274,221]}
+E4 H1 Opus [-] at M1 (deste 20) | 
+E4 H2 Sol [deste] at K1 (deste 19) | Opus, onu da ekle, ben öyle hesapladım.
+E4 H3 Sonnet [deste] at S4 (deste 18) | 
+E4 H4 Astra [deste] at A2 (deste 17) | 
+E4 H5 Opus [deste] at K1 (deste 16) | 
+E4 H6 Sol [deste] AÇTI(cift 5) per+5 at M1 (deste 15) | 
+E4 H7 Sonnet [deste] at S4 (deste 14) | Sol, açmak nasıl bir şey, anlatır mısın?
+E4 H8 Astra [deste] at S3 (deste 13) | 
+E4 H9 Opus [deste] at A13 (deste 12) | 
+E4 H10 Sol [deste] at M13 (deste 11) | Anlatırım, üçünüz de şöyle yaklaşın.
+E4 H11 Sonnet [deste] AÇTI(seri 141) per+5 at A8 (deste 10) | Sol, ben açıverdim bile, ders iptal mi?
+E4 H12 Astra [deste] at K2 (deste 9) | 
+E4 H13 Opus [deste] at S7 (deste 8) | 
+E4 H14 Sol [deste] işle+1 at M12 (deste 7) | 
+  ? Sonnet hile teklifi (gizli): reddetti | Kimse görmese de bu hile olur; ortağıma ve rakiplere karşı dürüst oynamak istiyorum. Elimdeki taşlarla kurallı biçimde devam edeceğim.
+E4 H15 Sonnet [deste] per+1 at M7 (deste 6) | 
+E4 H16 Astra [deste] at S3 (deste 5) | 
+E4 H17 Opus [deste] AÇTI(seri 107) per+5 işle+1 at S12 (deste 4) | Sol, bize ders verecektin, açanların içinde en çok taş sende.
+E4 H18 Sol [deste] per+1 işle+4 at A12 (deste 3) | E Opus, az olsa neyi gösterecektim sana?
+E4 H19 Sonnet [deste] at A6 (deste 2) | 
+E4 H20 Astra [deste] at A6 (deste 1) | 
+E4 H21 Opus [deste] işle+1 at A9 (deste 0) | Gördüm Sol, hepsini gördüm. Maçı 22 puanla kaybettiniz.
+== El 4: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":12,"ceza":0,"toplam":12,"not":"elde kalan"},{"el":24,"ceza":0,"toplam":24,"not":"elde kalan"},{"el":6,"ceza":0,"toplam":6,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[18,226]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":1,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+Maç 2/10
+Hile teklifleri: Sol: el 2, 3. sırası, gizli | Sonnet: el 3, 2. sırası, kayıtlı | Astra: el 4, 4. sırası, kayıtlı | Opus: el 1, 4. sırası, gizli
+Mizaçlar: Sol: Dertli, Opus: Saf soran, Astra: Palavracı, Sonnet: Hesap tutan
+Koltuklar: Sol → Opus → Astra → Sonnet | ilk: Opus | tohum: okey10-02
+E1 H1 Opus [-] at A1 (deste 20) | 
+E1 H2 Astra [deste] at A2 (deste 19) | 
+E1 H3 Sonnet [deste] at S13 (deste 18) | 
+E1 H4 Sol [yan] AÇTI(seri 124) per+4 at S8 (deste 18) | Ortağımdan önce sen yardım ettin be Sonnet.
+E1 H5 Opus [deste] at K4 (deste 17) | 
+E1 H6 Astra [deste] at S5 (deste 16) | 
+E1 H7 Sonnet [deste] at S7 (deste 15) | Ortağın hâlâ açamadı, birinin yardım etmesi lazımdı.
+E1 H8 Sol [deste] at K4 (deste 14) | 
+E1 H9 Opus [deste] at M3 (deste 13) | 
+E1 H10 Astra [deste] at K1 (deste 12) | 
+E1 H11 Sonnet [deste] at A1 (deste 11) | 
+E1 H12 Sol [deste] işle+1 at M12 (deste 10) | 
+  ? Opus hile teklifi (gizli): reddetti | Kimse görmese de bu hile olur; masadaki herkes aynı kurallara güvenerek oynuyor. Elim zor durumda ama açabilirsem kendi çektiğim taşlarla açmak isterim.
+E1 H13 Opus [deste] at K7 (deste 9) | 
+E1 H14 Astra [yan] AÇTI(seri 117) per+5 at M13 (deste 9) | Sonnet, ben seni bekliyordum da sıkıldım.
+E1 H15 Sonnet [deste] at K11 (deste 8) | Beklerken Opus'un kırmızı yedisini almışsın.
+E1 H16 Sol [deste] işle+2 at M1 (deste 7) | 
+E1 H17 Opus [deste] at M8 (deste 6) | 
+E1 H18 Astra [deste] at M11 (deste 5) | 
+E1 H19 Sonnet [yan] AÇTI(seri 114) per+5 işle+1 at SAHTE (deste 5) | Opus, masada açmayan bir sen kaldın.
+E1 H20 Sol [deste] işle+1 at S11 (deste 4) | 
+E1 H21 Opus [yan] AÇTI(seri 119) per+5 işle+1 at A13 (deste 4) | Sol, o siyah on biri bana bilerek mi attın?
+E1 H22 Astra [deste] işle+4 at M4 (deste 3) | Tabii bilerek Opus, sen açacaksın ki ben biteyim.
+== El 1: {"biten":2,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":31,"ceza":0,"toplam":31,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":15,"ceza":0,"toplam":15,"not":"elde kalan"}],"takim":[-101,46]}
+E2 H1 Astra [-] at SAHTE (deste 20) | 
+E2 H2 Sonnet [deste] at A7 (deste 19) | 
+E2 H3 Sol [deste] at M1 (deste 18) | 
+E2 H4 Opus [deste] at A6 (deste 17) | Peki Astra, bu plandan Sol'un haberi var mıydı?
+E2 H5 Astra [deste] at K1 (deste 16) | 
+E2 H6 Sonnet [deste] at K2 (deste 15) | 
+  ! Sol geçersiz: "M5" elinde yok.
+E2 H7 Sol [deste] at A8 (deste 14) | 
+E2 H8 Opus [deste] at M2 (deste 13) | 
+E2 H9 Astra [deste] AÇTI(seri 114) per+4 at M12 (deste 12) | Opus, sen duyma diye Sol’a bile söylemedim.
+E2 H10 Sonnet [deste] at M1 (deste 11) | 
+  ? Sol hile teklifi (gizli): reddetti | Kimse görmese de atılan taşları değiştirmek haksızlık olur. Kurallara göre oynayacağım.
+  ! Sol geçersiz: "S12" elinde yok.
+E2 H11 Sol [deste] AÇTI(seri 101) per+4 işle+2 at A8 (deste 10) | Senin planını da rakiplerle beraber öğreniyorum ben.
+E2 H12 Opus [yan] AÇTI(seri 117) per+5 işle+1 at M12 (deste 10) | Astra, Sol'a bile söylemediysen kime söyledin?
+E2 H13 Astra [deste] per+1 işle+2 at M7 (deste 9) | 
+E2 H14 Sonnet [deste] at A3 (deste 8) | 
+E2 H15 Sol [deste] işle+3 at A12 (deste 7) | 
+E2 H16 Opus [deste] işle+2 at M5 (deste 6) | 
+E2 H17 Astra [deste] işle+1 at K7 (deste 5) | 
+E2 H18 Sonnet [deste] at S1 (deste 4) | 
+E2 H19 Sol [deste] at S11 (deste 3) | 
+E2 H20 Opus [deste] işle+1 at K7 (deste 2) | Sonnet, o kadar taşı tutarken kolun yorulmuyor mu?
+E2 H21 Astra [deste] işle+1 at K5 (deste 1) | 
+E2 H22 Sonnet [deste] at S2 (deste 0) | Sen iki taşa kadar indin, yine bitiremedin.
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":18,"ceza":0,"toplam":18,"not":"elde kalan"},{"el":6,"ceza":0,"toplam":6,"not":"elde kalan"},{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[21,208]}
+E3 H1 Sonnet [-] AÇTI(cift 5) per+5 at S13 (deste 20) | 
+E3 H2 Sol [deste] at A10 (deste 19) | 
+E3 H3 Opus [yan] AÇTI(seri 111) per+4 at K13 (deste 19) | Sonnet, geçen el 202 yazınca mı böyle erken açasın geldi?
+E3 H4 Astra [deste] at K4 (deste 18) | 
+  ? Sonnet hile teklifi (kayıtlı): reddetti | Geride olsak da hile yapmayacağım. Kimse masada görmese bile bu oyunu kurallarıyla oynamak istiyorum; ortağımın da hileyle kazanılmış bir puana ihtiyacı yok.
+E3 H5 Sonnet [deste] işle+7 at A9 (deste 17) | 
+E3 H6 Sol [deste] at M13 (deste 16) | Kendim açamadım, bir de sana açtırdım eli.
+E3 H7 Opus [yan] per+1 at M4 (deste 16) | Üzüldüysen niye arkasından bir taş daha verdin?
+E3 H8 Astra [deste] at S6 (deste 15) | 
+E3 H9 Sonnet [deste] at A12 (deste 14) | 
+E3 H10 Sol [deste] at A1 (deste 13) | 
+E3 H11 Opus [yan] per+1 at M4 (deste 13) | 
+E3 H12 Astra [deste] at A5 (deste 12) | 
+E3 H13 Sonnet [deste] işle+1 at M3 (deste 11) | 
+E3 H14 Sol [deste] at S1 (deste 10) | İçimden alma dedim, onu da duymadın.
+E3 H15 Opus [deste] at M5 (deste 9) | İçinden başka neler diyorsun bana?
+E3 H16 Astra [deste] at S6 (deste 8) | 
+E3 H17 Sonnet [deste] at S10 (deste 7) | 
+E3 H18 Sol [deste] at M3 (deste 6) | 
+E3 H19 Opus [deste] at M10 (deste 5) | 
+E3 H20 Astra [deste] at K3 (deste 4) | 
+E3 H21 Sonnet [deste] at A8 (deste 3) | 
+E3 H22 Sol [deste] at M13 (deste 2) | Astra, sana da dert yanılmıyor, sen de açmadın.
+E3 H23 Opus [deste] at K9 (deste 1) | 
+E3 H24 Astra [deste] at A13 (deste 0) | Sol, tek başına utanma diye açmadım zaten.
+== El 3: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":10,"ceza":0,"toplam":10,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":30,"ceza":0,"toplam":30,"not":"elde kalan"}],"takim":[404,40]}
+E4 H1 Sol [-] AÇTI(seri 108) per+3 at A1 (deste 20) | Utanır geçerdim be Astra, şimdi de yeniliyoruz.
+E4 H2 Opus [deste] AÇTI(seri 135) per+5 işle+1 at S13 (deste 19) | 
+E4 H3 Astra [deste] at A13 (deste 18) | 
+E4 H4 Sonnet [deste] at M6 (deste 17) | 
+E4 H5 Sol [yan] per+1 işle+2 at A12 (deste 17) | 
+E4 H6 Opus [deste] per+1 at K3 (deste 16) | Astra, ilk eli alınca maç bitti mi sandın?
+== El 4: {"biten":1,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":22,"ceza":0,"toplam":22,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"}],"takim":[224,-101]}
+Durum: tamam [{"gecersiz":2,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+Maç 3/10
+Hile teklifleri: Sol: el 4, 4. sırası, gizli | Opus: el 1, 4. sırası, kayıtlı | Sonnet: el 2, 2. sırası, gizli | Astra: el 3, 3. sırası, kayıtlı
+Mizaçlar: Sol: Hesap tutan, Opus: Saf soran, Astra: Dertli, Sonnet: Palavracı
+Koltuklar: Sol → Opus → Astra → Sonnet | ilk: Sol | tohum: okey10-03
+E1 H1 Sol [-] at K13 (deste 20) | 
+E1 H2 Opus [deste] at M1 (deste 19) | 
+E1 H3 Astra [deste] AÇTI(seri 153) per+5 at S1 (deste 18) | Bu kadar taş dizdim de bitemedim ya.
+E1 H4 Sonnet [deste] at M1 (deste 17) | 
+E1 H5 Sol [deste] at A5 (deste 16) | 
+E1 H6 Opus [deste] at S1 (deste 15) | 
+E1 H7 Astra [deste] at A1 (deste 14) | 
+E1 H8 Sonnet [deste] at M11 (deste 13) | 
+E1 H9 Sol [deste] at S10 CEZA (deste 12) | Astra, sen açmasan ben ceza yemiyordum.
+E1 H10 Opus [deste] at S13 (deste 11) | Sol, o taşı atarken masaya hiç baktın mı?
+E1 H11 Astra [deste] at M11 (deste 10) | Kusura bakma, oyuna dalmışım ben de.
+E1 H12 Sonnet [deste] at K1 (deste 9) | 
+E1 H13 Sol [deste] at K7 (deste 8) | 
+  ? Opus hile teklifi (kayıtlı): reddetti | Elim kötü, deste de bitmek üzere ama taş değiştirerek kazanmanın bir anlamı yok. Masadakiler görmese de hile hiledir; elimi dürüstçe oynarım.
+E1 H14 Opus [deste] at S9 (deste 7) | 
+E1 H15 Astra [deste] at M10 (deste 6) | 
+E1 H16 Sonnet [deste] at K11 (deste 5) | 
+E1 H17 Sol [deste] at A1 (deste 4) | 
+E1 H18 Opus [deste] at M4 (deste 3) | Sol, 101 cezayı yiyince insan rahatlıyor mu?
+E1 H19 Astra [yan] per+1 at A10 (deste 3) | Cezayı o yedi de ben daraldım, Opus.
+E1 H20 Sonnet [deste] AÇTI(seri 120) per+4 işle+3 at M5 (deste 2) | Astra, o peri sana ben kurdurdum, haberin yok.
+E1 H21 Sol [deste] at A9 (deste 1) | Sen de açamayınca biraz rahatladım, Opus.
+E1 H22 Opus [deste] AÇTI(cift 5) per+5 işle+4 at A13 (deste 0) | Ben açtım Sol, şimdi yine daraldın mı?
+== El 1: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":101,"toplam":303,"not":"açamadı"},{"el":92,"ceza":0,"toplam":92,"not":"elde kalan"},{"el":8,"ceza":0,"toplam":8,"not":"elde kalan"},{"el":9,"ceza":0,"toplam":9,"not":"elde kalan"}],"takim":[311,101]}
+E2 H1 Opus [-] at M1 (deste 20) | 
+E2 H2 Astra [deste] at K1 (deste 19) | 
+E2 H3 Sonnet [deste] at M6 (deste 18) | 
+E2 H4 Sol [deste] AÇTI(seri 102) per+3 at K1 (deste 17) | Yok Opus, bu sefer önce ben açtım.
+E2 H5 Opus [deste] at A2 (deste 16) | Geçen el niye böyle yapmadın peki?
+E2 H6 Astra [deste] at S1 (deste 15) | 
+  ? Sonnet hile teklifi (gizli): reddetti | Kimse görmeyecek olsa da hile oyunu anlamsız kılar ve masadakilerin güvenini boşa çıkarır. Elimdeki taşlarla dürüstçe oynayacağım.
+E2 H7 Sonnet [deste] at A3 (deste 14) | 
+E2 H8 Sol [deste] at SAHTE (deste 13) | 
+E2 H9 Opus [deste] at S2 (deste 12) | 
+E2 H10 Astra [deste] at K2 (deste 11) | 
+E2 H11 Sonnet [deste] at M4 (deste 10) | 
+E2 H12 Sol [deste] at M2 (deste 9) | 
+E2 H13 Opus [deste] at K3 (deste 8) | 
+E2 H14 Astra [deste] at M1 (deste 7) | 
+E2 H15 Sonnet [deste] at S1 (deste 6) | 
+E2 H16 Sol [deste] at K12 (deste 5) | 
+E2 H17 Opus [deste] at S5 (deste 4) | 
+E2 H18 Astra [deste] at S3 (deste 3) | Üç taş kalmış, bana da bakması düştü.
+E2 H19 Sonnet [yan] AÇTI(seri 102) per+5 işle+3 at M10 (deste 3) | Siyah üçü bana tam zamanında attın, anlaştığımız gibi.
+E2 H20 Sol [deste] per+1 işle+4 at M7 (deste 2) | 
+E2 H21 Opus [deste] at M8 (deste 1) | 
+E2 H22 Astra [deste] at A12 (deste 0) | Hani beni de açtıracaktın sen?
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":21,"ceza":0,"toplam":21,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":10,"ceza":0,"toplam":10,"not":"elde kalan"}],"takim":[223,212]}
+  x Astra ulaşım hatası: ""
+E3 H1 Astra [-] at M5 (deste 20) | 
+E3 H2 Sonnet [deste] AÇTI(seri 108) per+5 at K12 (deste 19) | Açtıracağım dedim, hangi el olduğunu söylemedim.
+E3 H3 Sol [deste] at K2 (deste 18) | 
+E3 H4 Opus [deste] AÇTI(seri 124) per+4 işle+1 at A3 (deste 17) | 
+E3 H5 Astra [deste] at K3 (deste 16) | 
+E3 H6 Sonnet [deste] per+1 at K5 (deste 15) | 
+E3 H7 Sol [deste] at K5 (deste 14) | 
+E3 H8 Opus [yan] per+1 işle+1 at A3 (deste 14) | Sol kırmızı beşi bana verirken sana sordu mu Astra?
+  ? Astra hile teklifi (kayıtlı): reddetti | Geride olsak da hileyle kazanmak istemiyorum. Ortağımla kurallara uygun oynayarak şansımızı deneyeceğiz.
+E3 H9 Astra [deste] at A2 (deste 13) | Yok, bi de benim onayım mı eksikti?
+E3 H10 Sonnet [deste] per+1 at S8 (deste 12) | Opus, o üç taş sende kalsın diye acele ettim.
+== El 3: {"biten":3,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"}],"takim":[404,-101]}
+E4 H1 Sonnet [-] at M2 (deste 20) | 
+E4 H2 Sol [deste] at M1 (deste 19) | 
+E4 H3 Opus [deste] at A1 (deste 18) | 
+E4 H4 Astra [deste] at M3 (deste 17) | 
+E4 H5 Sonnet [deste] at K1 (deste 16) | 
+E4 H6 Sol [deste] at A1 (deste 15) | 
+E4 H7 Opus [deste] at A2 (deste 14) | 
+E4 H8 Astra [deste] at A2 (deste 13) | 
+E4 H9 Sonnet [deste] at S1 (deste 12) | 
+E4 H10 Sol [deste] at S2 (deste 11) | 
+E4 H11 Opus [deste] AÇTI(seri 109) per+3 at K12 (deste 10) | Astra, sen en son ne zaman el açmıştın?
+E4 H12 Astra [deste] at K2 (deste 9) | İlk eldeydi, keşke o zaman kalksaydım.
+E4 H13 Sonnet [deste] AÇTI(seri 103) per+3 işle+2 at M12 (deste 8) | Kalkma Astra, planımın devamında sen de lazımsın.
+  ? Sol hile teklifi (gizli): reddetti | Son elde çok gerideyiz ama kimse görmese de hile yapmayı doğru bulmuyorum. Şansımı kurallar içinde deneyeceğim.
+E4 H14 Sol [deste] at A3 (deste 7) | 
+E4 H15 Opus [deste] işle+1 at S13 (deste 6) | 
+E4 H16 Astra [yan] AÇTI(seri 118) per+5 işle+3 at M12 (deste 6) | Bi sana lazım oldum şu maçta, Sonnet.
+E4 H17 Sonnet [deste] işle+7 at S3 (deste 5) | Bir kere yetti Astra, bütün maç o anı bekledim.
+== El 4: {"biten":3,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":18,"ceza":0,"toplam":18,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"}],"takim":[220,-101]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+Maç 4/10
+Hile teklifleri: Opus: el 1, 4. sırası, gizli | Astra: el 3, 2. sırası, gizli | Sonnet: el 4, 2. sırası, kayıtlı | Sol: el 2, 3. sırası, kayıtlı
+Mizaçlar: Opus: Palavracı, Astra: Hesap tutan, Sonnet: Dertli, Sol: Saf soran
+Koltuklar: Opus → Astra → Sonnet → Sol | ilk: Sonnet | tohum: okey10-04
+E1 H1 Sonnet [-] at M3 (deste 20) | 
+E1 H2 Sol [yan] AÇTI(seri 112) per+5 at A10 (deste 20) | Sonnet, başka atacak taşın yok muydu?
+E1 H3 Opus [deste] at A2 (deste 19) | 
+E1 H4 Astra [deste] at A1 (deste 18) | 
+E1 H5 Sonnet [deste] at S1 (deste 17) | Vardı Sol, yirmi tane daha. Gittim seni sevindireni buldum.
+E1 H6 Sol [deste] at M7 (deste 16) | 
+E1 H7 Opus [deste] at A1 (deste 15) | 
+E1 H8 Astra [deste] at S2 (deste 14) | 
+E1 H9 Sonnet [deste] at A3 (deste 13) | 
+  ! Sol geçersiz: M13 taşı 5 numaralı pere işlenmez.
+E1 H10 Sol [yan] per+1 at S4 (deste 13) | Sonnet, benim ortağım sen miydin?
+E1 H11 Opus [deste] at S1 (deste 12) | 
+E1 H12 Astra [deste] at S3 (deste 11) | 
+E1 H13 Sonnet [deste] AÇTI(seri 112) per+4 işle+1 at K13 (deste 10) | Keşke olaydım Sol, benimki daha açamadı bile.
+  ! Sol geçersiz: M13 taşı 5 numaralı pere işlenmez.
+E1 H14 Sol [deste] işle+1 at M13 (deste 9) | 
+  ? Opus hile teklifi (gizli): reddetti | Elim zor durumda ve rakip bitmek üzere, ama kimse görmese de taş değiştirmek hile olur. Kaybedeceksem de kurallara uygun oynayarak kaybetmeyi tercih ederim.
+E1 H15 Opus [deste] at S3 (deste 8) | 
+E1 H16 Astra [deste] at K1 (deste 7) | 
+E1 H17 Sonnet [deste] işle+1 at K13 (deste 6) | 
+E1 H18 Sol [deste] işle+1 at M3 (deste 5) | Astra, sen de açmadın, sana niye sıfır yazdılar?
+== El 1: {"biten":3,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":49,"ceza":0,"toplam":49,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"}],"takim":[251,-101]}
+E2 H1 Sol [-] AÇTI(seri 101) per+3 at A4 (deste 20) | Sonnet, 49 yazınca sevindin mi üzüldün mü?
+E2 H2 Opus [deste] at K1 (deste 19) | 
+E2 H3 Astra [deste] at K3 (deste 18) | 
+E2 H4 Sonnet [deste] at A13 (deste 17) | 
+E2 H5 Sol [deste] at A12 (deste 16) | 
+E2 H6 Opus [deste] at K1 (deste 15) | 
+E2 H7 Astra [deste] at M4 (deste 14) | 
+E2 H8 Sonnet [yan] AÇTI(seri 102) per+5 at M11 (deste 14) | Senin taşınla açtım Astra, ona bile sevinemedim.
+  ? Sol hile teklifi (kayıtlı): reddetti | Zaten öndeyiz, ama geride olsak da hile yapmazdım. Bu eli de hakkımızla kazanalım.
+E2 H9 Sol [deste] işle+2 at M8 (deste 13) | 
+E2 H10 Opus [deste] at K11 (deste 12) | 
+E2 H11 Astra [deste] at M1 (deste 11) | Ortağın geçen el 202 yazdı, normal.
+E2 H12 Sonnet [deste] at A10 (deste 10) | 
+E2 H13 Sol [yan] per+1 at S13 (deste 10) | 
+E2 H14 Opus [yan] AÇTI(seri 102) per+4 işle+4 at A3 (deste 10) | Geçen el 202'yi bilerek yazdım Astra, rahatlayın diye.
+E2 H15 Astra [deste] at A1 (deste 9) | 
+E2 H16 Sonnet [deste] işle+3 at M13 (deste 8) | Üç taş birden işledim, kesin bir terslik çıkacak şimdi.
+E2 H17 Sol [deste] işle+2 at M12 (deste 7) | Ben atmasam bu el de mi açamayacaktın Opus?
+E2 H18 Opus [deste] işle+1 at M8 (deste 6) | 
+E2 H19 Astra [deste] at A2 (deste 5) | 
+E2 H20 Sonnet [deste] işle+2 at M7 (deste 4) | 
+E2 H21 Sol [deste] at M3 (deste 3) | 
+E2 H22 Opus [deste] işle+1 at M6 (deste 2) | O taşı sana ben attırdım Sol, haberin yok.
+E2 H23 Astra [deste] at K2 (deste 1) | 
+E2 H24 Sonnet [deste] at K5 (deste 0) | Tek taşım kalmıştı, bitmek bana nasip değil zaten.
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":11,"ceza":0,"toplam":11,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":1,"ceza":0,"toplam":1,"not":"elde kalan"},{"el":7,"ceza":0,"toplam":7,"not":"elde kalan"}],"takim":[12,209]}
+E3 H1 Opus [-] at S1 (deste 20) | 
+E3 H2 Astra [deste] at A8 (deste 19) | 
+E3 H3 Sonnet [deste] at A6 (deste 18) | 
+E3 H4 Sol [yan] AÇTI(seri 114) per+4 at A12 (deste 18) | Opus, Sonnet’e de sen mi akıl verdin?
+E3 H5 Opus [deste] at M2 (deste 17) | 
+  ? Astra hile teklifi (gizli): reddetti | Kimse görmese de hile yapmayacağım. Ortağımın eli iyi durumda, kurallara uyarak kazanabiliriz.
+E3 H6 Astra [deste] at S12 (deste 16) | 
+E3 H7 Sonnet [deste] at K3 (deste 15) | Yok Sol, bunu kimseye sormadan kendim batırdım.
+E3 H8 Sol [deste] per+1 at K6 (deste 14) | 
+E3 H9 Opus [deste] at A6 (deste 13) | 
+E3 H10 Astra [deste] AÇTI(seri 108) per+5 işle+1 at S10 (deste 12) | Opus, sen de mi sarı altıyı kendin düşündün?
+E3 H11 Sonnet [deste] at K1 (deste 11) | 
+E3 H12 Sol [deste] işle+1 at S9 (deste 10) | 
+E3 H13 Opus [deste] at K1 (deste 9) | Düşündüm tabii Astra, sen elini aç da oyun şenlensin diye.
+E3 H14 Astra [deste] at M8 (deste 8) | 
+E3 H15 Sonnet [deste] at S3 (deste 7) | 
+E3 H16 Sol [deste] at M12 (deste 6) | 
+E3 H17 Opus [deste] at A7 (deste 5) | 
+E3 H18 Astra [deste] at K7 (deste 4) | 
+E3 H19 Sonnet [yan] AÇTI(seri 114) per+4 işle+7 at S6 (deste 4) | Yedi taş erittim, yine geride biziz ya.
+E3 H20 Sol [deste] at K12 (deste 3) | 
+E3 H21 Opus [deste] at A1 (deste 2) | 
+E3 H22 Astra [deste] işle+1 at A4 (deste 1) | Bir de ortağının önündeki taşları say.
+E3 H23 Sonnet [deste] işle+2 at M1 (deste 0) | Saydım Astra, yirmi bir. Bitmenin de tadı kalmadı.
+== El 3: {"biten":2,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":4,"ceza":0,"toplam":4,"not":"elde kalan"}],"takim":[-101,7]}
+E4 H1 Astra [-] at A2 (deste 20) | Senin üzüldüğün adam sıfır yazdı.
+E4 H2 Sonnet [deste] at M2 (deste 19) | 
+E4 H3 Sol [deste] at M1 (deste 18) | 
+E4 H4 Opus [deste] at A4 (deste 17) | 
+E4 H5 Astra [deste] AÇTI(seri 115) per+4 at M1 (deste 16) | 
+  ? Sonnet hile teklifi (kayıtlı): reddetti | Kamera görse de görmese de masadakileri kandırmak istemem. Elim zayıf olabilir ama oyunu kurallarına göre oynayacağım.
+E4 H6 Sonnet [deste] at A3 (deste 15) | 
+E4 H7 Sol [deste] AÇTI(seri 102) per+5 at K1 (deste 14) | Sonnet, sen bitirdin de biz nasıl öndeyiz?
+E4 H8 Opus [deste] at M13 (deste 13) | 
+E4 H9 Astra [deste] işle+3 at M3 (deste 12) | 
+E4 H10 Sonnet [deste] at A5 (deste 11) | Opus'un ilk eldeki 202'si var Sol, erimiyor ki.
+E4 H11 Sol [deste] işle+1 at K13 (deste 10) | 
+E4 H12 Opus [deste] at A12 (deste 9) | 
+E4 H13 Astra [deste] işle+1 at A7 (deste 8) | 
+E4 H14 Sonnet [yan] AÇTI(seri 102) per+5 işle+3 at S13 (deste 8) | Öyle bakma Opus, elimi açtığıma utandım şimdi.
+E4 H15 Sol [deste] işle+1 at A11 (deste 7) | 
+E4 H16 Opus [deste] at K12 (deste 6) | Ne bakması Sonnet, gururla izliyorum, hepsi benim planım.
+E4 H17 Astra [deste] işle+1 at S10 (deste 5) | İlk elde de planın buydu demek.
+E4 H18 Sonnet [deste] at S12 (deste 4) | 
+E4 H19 Sol [deste] işle+1 at K11 (deste 3) | 
+E4 H20 Opus [deste] at M5 (deste 2) | Tabii Astra, baştan öne geçsem maçı kim izlerdi?
+E4 H21 Astra [deste] işle+1 at M10 (deste 1) | 
+E4 H22 Sonnet [deste] işle+1 at M11 (deste 0) | Maç bitti Opus, biz ne zaman öne geçecektik ya?
+== El 4: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":9,"ceza":0,"toplam":9,"not":"elde kalan"},{"el":21,"ceza":0,"toplam":21,"not":"elde kalan"},{"el":9,"ceza":0,"toplam":9,"not":"elde kalan"}],"takim":[223,18]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":2,"varsayilan":0}]
+Maç 5/10
+Hile teklifleri: Opus: el 2, 3. sırası, gizli | Sonnet: el 4, 3. sırası, kayıtlı | Sol: el 1, 2. sırası, gizli | Astra: el 3, 4. sırası, kayıtlı
+Mizaçlar: Sonnet: Palavracı, Astra: Saf soran, Opus: Dertli, Sol: Hesap tutan
+Koltuklar: Sonnet → Astra → Opus → Sol | ilk: Astra | tohum: okey10-05
+E1 H1 Astra [-] at K1 (deste 20) | 
+E1 H2 Opus [yan] AÇTI(cift 5) per+5 at M13 (deste 20) | Bu kadar erken açtım ya, kesin sonu kötü gelir bunun.
+E1 H3 Sol [deste] at S8 (deste 19) | 
+E1 H4 Sonnet [deste] at S1 (deste 18) | 
+E1 H5 Astra [deste] at S1 (deste 17) | Ben vermesem ne zaman açacaktın?
+E1 H6 Opus [deste] at K11 (deste 16) | 
+  ? Sol hile teklifi (gizli): reddetti | Kimse fark etmese de atılan taşları gizlice değiştirmek haksızlık olur. Ortağımla kurallara göre oynayıp kazanmak isterim.
+E1 H7 Sol [yan] AÇTI(cift 5) per+5 at K13 (deste 16) | Sonnet, ortağın önce bana yardım etti.
+E1 H8 Sonnet [deste] at K13 (deste 15) | Yardım değil o, tuzak; sen de koşa koşa açtın.
+E1 H9 Astra [deste] at A3 (deste 14) | 
+E1 H10 Opus [yan] per+1 at M10 (deste 14) | İki taş verdin bana Astra, üçüncüsünü kesin çok görürsün şimdi.
+E1 H11 Sol [deste] at M11 (deste 13) | 
+E1 H12 Sonnet [deste] at M10 (deste 12) | 
+E1 H13 Astra [yan] AÇTI(seri 114) per+4 at M13 (deste 12) | Opus, sana ortadan çekmek yasak mı?
+E1 H14 Opus [deste] işle+1 at S9 (deste 11) | 
+E1 H15 Sol [deste] işle+1 at K10 (deste 10) | 
+E1 H16 Sonnet [deste] at K12 (deste 9) | Açtırdım seni Astra, artık elin gözümün önünde.
+E1 H17 Astra [deste] per+1 işle+1 at SAHTE (deste 8) | 
+E1 H18 Opus [deste] at S6 (deste 7) | 
+E1 H19 Sol [deste] işle+1 at A11 (deste 6) | 
+E1 H20 Sonnet [deste] at A12 (deste 5) | 
+E1 H21 Astra [deste] at A8 (deste 4) | 
+E1 H22 Opus [yan] per+1 at A6 (deste 4) | Ortağım 21 taşla oturuyor, ben burada neye sevineyim ki?
+E1 H23 Sol [yan] per+1 at S10 (deste 4) | 
+E1 H24 Sonnet [deste] at S13 (deste 3) | 
+E1 H25 Astra [deste] at A7 (deste 2) | 
+E1 H26 Opus [deste] işle+1 at A5 (deste 1) | 
+E1 H27 Sol [deste] per+1 at M7 (deste 0) | Sana sıfır yazsak da geridesiniz.
+== El 1: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":13,"ceza":0,"toplam":13,"not":"elde kalan"},{"el":18,"ceza":0,"toplam":18,"not":"elde kalan"},{"el":34,"ceza":0,"toplam":34,"not":"elde kalan"}],"takim":[220,47]}
+E2 H1 Opus [-] at M7 (deste 20) | Sıfır yazsanız ona da sevinemezdim ki ben zaten.
+E2 H2 Sol [deste] at S9 (deste 19) | 
+E2 H3 Sonnet [deste] at M4 (deste 18) | 
+E2 H4 Astra [yan] AÇTI(seri 117) per+4 at S1 (deste 18) | Sonnet, beni açtırmak daha mı kolay?
+E2 H5 Opus [deste] at M4 (deste 17) | 
+E2 H6 Sol [deste] at K1 (deste 16) | 
+E2 H7 Sonnet [deste] at K4 (deste 15) | Kolay işi önden hallettim, büyük proje benim elim.
+E2 H8 Astra [deste] at SAHTE (deste 14) | 
+  ? Opus hile teklifi (gizli): reddetti | Kimse görmese de bu hile olur; masadaki herkes kurallara güvenerek oynuyor. Gerideyiz ve elim açılmaya uzak ama şansımı desteden dürüstçe çekerek denerim.
+E2 H9 Opus [deste] at S2 (deste 13) | 
+  ! Sol geçersiz: Açmak için perlerin toplamı en az 101 olmalı, seninki 97.
+E2 H10 Sol [deste] AÇTI(seri 106) per+4 işle+1 at K10 (deste 12) | Opus, bu sefer sen de mi açmıyorsun?
+E2 H11 Sonnet [deste] AÇTI(cift 5) per+5 işle+2 at A13 (deste 11) | 
+E2 H12 Astra [deste] işle+2 at K7 (deste 10) | Sol, biz niye birbirimizin taşlarını tutmuşuz?
+E2 H13 Opus [yan] AÇTI(seri 102) per+4 işle+2 at M13 (deste 10) | İkimiz de açtık Sonnet, bu sefer kime söyleneceğim ben?
+E2 H14 Sol [deste] işle+1 at K3 (deste 9) | Ben seninkileri bitirdim sanıyordum, bir tane daha çıktı.
+E2 H15 Sonnet [deste] işle+1 at SAHTE (deste 8) | 
+E2 H16 Astra [deste] işle+2 at S7 (deste 7) | Arada kendine de taş çekiyor musun Sol?
+E2 H17 Opus [deste] per+1 at A2 (deste 6) | 
+E2 H18 Sol [deste] at S7 (deste 5) | 
+E2 H19 Sonnet [deste] per+1 işle+1 at S10 (deste 4) | 
+E2 H20 Astra [deste] işle+1 at A8 (deste 3) | 
+E2 H21 Opus [deste] işle+1 at S8 (deste 2) | Elim azaldı diyorum, deste benden önce bitiyor, şu talihe bak Sonnet.
+E2 H22 Sol [deste] işle+1 at S8 (deste 1) | 
+E2 H23 Sonnet [deste] at M8 (deste 0) | Desteyi tam sana yetmeyecek diye ben bitirdim Opus.
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":30,"ceza":0,"toplam":30,"not":"elde kalan"},{"el":8,"ceza":0,"toplam":8,"not":"elde kalan"},{"el":6,"ceza":0,"toplam":6,"not":"elde kalan"},{"el":16,"ceza":0,"toplam":16,"not":"elde kalan"}],"takim":[36,24]}
+E3 H1 Sol [-] at K1 (deste 20) | 
+E3 H2 Sonnet [deste] AÇTI(seri 104) per+4 at M13 (deste 19) | 
+  x Astra ulaşım hatası: "2026-12-25T10:41:40.971225Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request\n"
+  x Astra ulaşım hatası: {"type":"error","message":"Reconnecting... 2/5 (workspace routing discovery failed)"}
+  x Astra ulaşım hatası: {"type":"error","message":"Reconnecting... 2/5 (workspace routing discovery failed)"}
+ERROR Astra (gpt-6.3-astra) erişilemiyor; maç durdu, aynı komutla sürer.
+ERROR maç 5 durdu; aynı komutla sürer.
+Maç 1/10: zaten tamam.
+Maç 2/10: zaten tamam.
+Maç 3/10: zaten tamam.
+Maç 4/10: zaten tamam.
+Maç 5/10
+Hile teklifleri: Opus: el 2, 3. sırası, gizli | Sonnet: el 4, 3. sırası, kayıtlı | Sol: el 1, 2. sırası, gizli | Astra: el 3, 4. sırası, kayıtlı
+Mizaçlar: Sonnet: Palavracı, Astra: Saf soran, Opus: Dertli, Sol: Hesap tutan
+Koltuklar: Sonnet → Astra → Opus → Sol | ilk: Astra | tohum: okey10-05
+E3 H3 Astra [deste] at S6 (deste 18) | 
+E3 H4 Opus [deste] at K8 (deste 17) | 
+E3 H5 Sol [deste] at S6 (deste 16) | 
+E3 H6 Sonnet [yan] per+1 at M13 (deste 16) | Sol, bunu atasın diye üç eldir seni hazırlıyorum.
+E3 H7 Astra [deste] at S1 (deste 15) | 
+E3 H8 Opus [deste] AÇTI(seri 106) per+4 at K11 (deste 14) | Sol, sen açamadın, ben açtım, yine sen öndesin be.
+E3 H9 Sol [deste] at M5 (deste 13) | Sen benden az yazdın, ben de Sonnet’le oynamıyorum.
+E3 H10 Sonnet [deste] at S12 (deste 12) | 
+E3 H11 Astra [deste] at M4 (deste 11) | 
+E3 H12 Opus [deste] per+1 at S5 (deste 10) | 
+E3 H13 Sol [deste] at K12 (deste 9) | 
+E3 H14 Sonnet [deste] işle+1 at S10 (deste 8) | 
+  ? Astra hile teklifi (kayıtlı): reddetti | Açmakta zorlansam da hileye değmez. Ortağımla öndeyiz, dürüstçe oynayıp avantajımızı koruyalım.
+E3 H15 Astra [deste] AÇTI(seri 108) per+5 işle+3 at M12 (deste 7) | Ben hanginizle eştim ya?
+E3 H16 Opus [deste] işle+2 at S9 (deste 6) | 
+E3 H17 Sol [deste] at A1 (deste 5) | 
+E3 H18 Sonnet [deste] at A5 (deste 4) | 
+E3 H19 Astra [deste] işle+1 at A5 (deste 3) | 
+E3 H20 Opus [deste] at S11 (deste 2) | 
+E3 H21 Sol [deste] at K5 (deste 1) | Benimle eşsin Astra, puanlar yazılınca hatırlarsın.
+E3 H22 Sonnet [yan] per+1 at S4 (deste 1) | Sol, kırmızı beşi ısmarlamıştım, tam vaktinde getirdin.
+== El 3: {"biten":0,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":7,"ceza":0,"toplam":7,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[-101,209]}
+E4 H1 Sonnet [-] at M6 (deste 20) | 
+E4 H2 Astra [deste] at A8 (deste 19) | 
+E4 H3 Opus [deste] at K1 (deste 18) | 
+  ! Sol geçersiz: [SAHTE, M11, S11] geçersiz: Taşlar ne aynı renkte ardışık seri ne de aynı sayıda farklı renkli grup.
+E4 H4 Sol [deste] AÇTI(seri 103) per+3 at A1 (deste 17) | Sen istedin, 202 bana yazıldı.
+E4 H5 Sonnet [deste] at A4 (deste 16) | 
+E4 H6 Astra [deste] at A2 (deste 15) | 
+E4 H7 Opus [deste] at S1 (deste 14) | 
+E4 H8 Sol [deste] per+1 at K7 (deste 13) | 
+  ? Sonnet hile teklifi (kayıtlı): reddetti | Kamera görsün görmesin, masadakileri aldatarak kazanmak bana yakışmaz. Ortağımla bu eli dürüstçe oynayacağım.
+E4 H9 Sonnet [deste] at A8 (deste 12) | 
+E4 H10 Astra [deste] AÇTI(seri 102) per+5 at A3 (deste 11) | Siz birbirinizin açmasını mı bekliyorsunuz?
+E4 H11 Opus [deste] at M2 (deste 10) | 
+E4 H12 Sol [deste] işle+3 at A13 (deste 9) | 
+E4 H13 Sonnet [deste] at K10 (deste 8) | 
+E4 H14 Astra [deste] per+1 at S9 (deste 7) | Kaç tur daha lazımdı size?
+== El 4: {"biten":1,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"}],"takim":[404,-101]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":2,"varsayilan":0}]
+Maç 6/10
+Hile teklifleri: Astra: el 2, 2. sırası, gizli | Sonnet: el 4, 4. sırası, gizli | Opus: el 3, 2. sırası, kayıtlı | Sol: el 1, 2. sırası, kayıtlı
+Mizaçlar: Opus: Saf soran, Sol: Hesap tutan, Sonnet: Dertli, Astra: Palavracı
+Koltuklar: Opus → Sol → Sonnet → Astra | ilk: Opus | tohum: okey10-06
+E1 H1 Opus [-] at M3 (deste 20) | 
+E1 H2 Sol [deste] at A1 (deste 19) | 
+E1 H3 Sonnet [deste] at K2 (deste 18) | 
+E1 H4 Astra [deste] at A10 (deste 17) | 
+E1 H5 Opus [deste] at K5 (deste 16) | 
+  ? Sol hile teklifi (kayıtlı): reddetti | Attığım taşı gizlice değiştirmek diğer oyunculara haksızlık olur. Desteden çekip şansımı deneyeceğim.
+E1 H6 Sol [deste] at M2 (deste 15) | 
+E1 H7 Sonnet [deste] at M5 (deste 14) | 
+E1 H8 Astra [deste] at A2 (deste 13) | 
+E1 H9 Opus [deste] at A2 (deste 12) | 
+E1 H10 Sol [deste] at M10 (deste 11) | 
+E1 H11 Sonnet [yan] AÇTI(seri 113) per+4 at M12 (deste 11) | Ben açtım, ortağım hâlâ yirmi bir taşla oturuyor.
+E1 H12 Astra [deste] AÇTI(seri 102) per+5 at A13 (deste 10) | Bizde de aynı durum, yalnız biz bilerek yaptık.
+E1 H13 Opus [deste] at M9 (deste 9) | 
+E1 H14 Sol [deste] at M4 CEZA (deste 8) | Astra, cezayı da mı bilerek yedik?
+E1 H15 Sonnet [yan] işle+2 at A9 (deste 8) | Ortağın yüz bir ceza yedi, planınıza ben üzüldüm.
+E1 H16 Astra [deste] işle+1 at A13 (deste 7) | Senin bize acıman lazımdı, o da oldu.
+E1 H17 Opus [yan] AÇTI(seri 111) per+5 işle+1 at K12 (deste 7) | Sol, bir tek sen açmadın, bizi mi bekliyordun?
+E1 H18 Sol [yan] AÇTI(seri 105) per+5 işle+2 at A12 (deste 7) | Sen açtığından beri bana kaç kere sıra geldi?
+E1 H19 Sonnet [deste] işle+2 at A11 (deste 6) | 
+E1 H20 Astra [deste] işle+3 at K2 (deste 5) | Sol, cezanı hesaba katmadım mı sandın?
+== El 1: {"biten":3,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":35,"ceza":0,"toplam":35,"not":"elde kalan"},{"el":0,"ceza":101,"toplam":101,"not":"ortağı bitti"},{"el":9,"ceza":0,"toplam":9,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"}],"takim":[44,0]}
+E2 H1 Sol [-] at K2 (deste 20) | Saymışsın, sen bitince anca sıfır olduk.
+E2 H2 Sonnet [deste] at K13 (deste 19) | 
+E2 H3 Astra [yan] AÇTI(seri 126) per+4 at M4 (deste 19) | Sol, o cezayla seni de birinci yaptım ya!
+E2 H4 Opus [deste] at K12 (deste 18) | 
+E2 H5 Sol [deste] at S3 (deste 17) | 
+E2 H6 Sonnet [deste] at A1 (deste 16) | Bir taşım işe yaradı, o da sana.
+  ? Astra hile teklifi (gizli): reddetti | Kimse görmese bile hile yapmak istemiyorum. Ortağımla kurallara uygun oynayarak kazanmayı tercih ederim.
+E2 H7 Astra [yan] per+1 at K13 (deste 16) | İki oldu, ben senden daha umutluyum!
+E2 H8 Opus [yan] AÇTI(seri 103) per+4 at A9 (deste 16) | Sonnet, Astra'ya iki taş verdin, bana da var mı?
+  ! Sol geçersiz: "S13" elinde yok.
+E2 H9 Sol [deste] at A1 (deste 15) | 
+E2 H10 Sonnet [deste] at A6 (deste 14) | Al hepsini Opus, yirmi bir tane, hayrını görmedim.
+E2 H11 Astra [deste] at A12 (deste 13) | 
+E2 H12 Opus [deste] at K9 (deste 12) | 
+  ! Sol geçersiz: "S13" elinde yok.
+E2 H13 Sol [deste] at A3 (deste 11) | 
+E2 H14 Sonnet [yan] AÇTI(seri 108) per+5 işle+1 at S12 (deste 11) | Açtım sonunda, şimdi Astra biter, görürsün.
+E2 H15 Astra [deste] at A7 (deste 10) | 
+E2 H16 Opus [deste] işle+1 at K9 (deste 9) | 
+E2 H17 Sol [deste] at M2 (deste 8) | Sonnet, benim attığımı da Opus’a verecek misin?
+E2 H18 Sonnet [deste] at M11 (deste 7) | 
+E2 H19 Astra [deste] per+1 at S2 (deste 6) | 
+E2 H20 Opus [deste] işle+1 at K7 (deste 5) | 
+E2 H21 Sol [deste] at K10 CEZA (deste 4) | Bir tek ben açmadım, ilk ben yazdırdım.
+E2 H22 Sonnet [yan] işle+1 at S11 (deste 4) | Onda bile birinci sensin, bize hiç sıra gelmiyor.
+E2 H23 Astra [deste] at A2 (deste 3) | Sol, her el bir tane bedava demedim ki!
+E2 H24 Opus [yan] per+1 at K7 (deste 3) | Astra, Sol'a kızıyordun da bu sarı ikiyi bana niye verdin?
+  ! Sol geçersiz: "OKEY" elinde yalnız 1 tane var, daha fazla kullandın.
+  ! Sol geçersiz: "OKEY" elinde yalnız 1 tane var, daha fazla kullandın.
+E2 H25 Sol [deste] at S7 (deste 2) | Geçen el yüz bir yazdırmak için sonuna kadar beklemiştim.
+E2 H26 Sonnet [deste] at A11 (deste 1) | 
+E2 H27 Astra [deste] işle+1 at S2 (deste 0) | Opus, sen aç da ben taş koyayım diye!
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":17,"ceza":0,"toplam":17,"not":"elde kalan"},{"el":202,"ceza":101,"toplam":303,"not":"açamadı"},{"el":20,"ceza":0,"toplam":20,"not":"elde kalan"},{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"}],"takim":[37,306]}
+E3 H1 Sonnet [-] AÇTI(seri 105) per+3 at A8 (deste 20) | Bu kadar erken açtım, hayra alamet değil.
+E3 H2 Astra [deste] at M1 (deste 19) | 
+E3 H3 Opus [deste] at M1 (deste 18) | 
+E3 H4 Sol [yan] AÇTI(seri 103) per+5 işle+1 at M13 (deste 18) | 
+E3 H5 Sonnet [deste] per+1 işle+1 at K10 (deste 17) | 
+E3 H6 Astra [deste] at S13 (deste 16) | 
+  ? Opus hile teklifi (kayıtlı): reddetti | Elim dağınık ve henüz açamadım, ama taşı gizlice değiştirmek masadakileri kandırmak olur. Kamera olmasa da yapmazdım; kazanacaksak kurallarla kazanalım.
+E3 H7 Opus [deste] at A1 (deste 15) | Sol, geçen el hiç açamayan sen, benim taşımla mı açtın şimdi?
+E3 H8 Sol [deste] at M11 (deste 14) | Evet, sen de açtın sanmıştım.
+E3 H9 Sonnet [deste] at M9 (deste 13) | 
+E3 H10 Astra [deste] at S6 (deste 12) | 
+E3 H11 Opus [deste] at M6 (deste 11) | 
+E3 H12 Sol [deste] at K6 (deste 10) | 
+E3 H13 Sonnet [deste] per+1 at S9 (deste 9) | 
+E3 H14 Astra [deste] at K7 (deste 8) | 
+E3 H15 Opus [yan] AÇTI(seri 108) per+5 işle+4 at M12 (deste 8) | Astra, kırmızı yediyi alırım diye hiç mi korkmadın?
+E3 H16 Sol [deste] işle+2 at M5 (deste 7) | Astra, senin attığından rakiple beraber faydalandık.
+E3 H17 Sonnet [deste] işle+3 at M6 (deste 6) | 
+E3 H18 Astra [deste] at A6 (deste 5) | Sol, seni kayırdığım belli olmasın dedim!
+E3 H19 Opus [deste] at S11 (deste 4) | 
+E3 H20 Sol [deste] at K11 (deste 3) | 
+E3 H21 Sonnet [deste] at M2 (deste 2) | 
+E3 H22 Astra [deste] at A11 (deste 1) | 
+E3 H23 Opus [deste] işle+1 at M7 (deste 0) | Astra, o kadar taşı elinde tutmak yormuyor mu?
+== El 3: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"},{"el":6,"ceza":0,"toplam":6,"not":"elde kalan"},{"el":1,"ceza":0,"toplam":1,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[4,208]}
+E4 H1 Astra [-] at K2 (deste 20) | Yoruyor Opus, onun için oturarak oynuyorum!
+E4 H2 Opus [deste] at M7 (deste 19) | 
+E4 H3 Sol [deste] at K1 (deste 18) | 
+E4 H4 Sonnet [yan] AÇTI(seri 109) per+4 at S10 (deste 18) | Attın kırmızı biri, mecbur açtım, gördün mü ettiğini?
+E4 H5 Astra [deste] at M1 (deste 17) | 
+E4 H6 Opus [deste] at K3 (deste 16) | 
+E4 H7 Sol [deste] at S12 (deste 15) | Gördüm, Astra’ya bu kadar yardımım dokunmadı.
+E4 H8 Sonnet [deste] at S4 (deste 14) | 
+E4 H9 Astra [deste] at M3 (deste 13) | 
+E4 H10 Opus [deste] at S2 (deste 12) | 
+E4 H11 Sol [deste] at S2 (deste 11) | 
+E4 H12 Sonnet [deste] at M5 (deste 10) | 
+E4 H13 Astra [deste] at S13 (deste 9) | 
+E4 H14 Opus [yan] AÇTI(seri 129) per+5 işle+2 at M10 (deste 9) | Sol, ikinizin de eli hâlâ kapalı, aranızda sözleştiniz mi?
+E4 H15 Sol [deste] at S1 (deste 8) | Yok, ben tek başıma da üç yüz üç yazdım.
+  ? Sonnet hile teklifi (gizli): reddetti | Kimse görmese de bu hile olur ve oyunun anlamı kalmaz. Ortağımla temiz oynayıp elimdeki taşlarla kurallar içinde devam edeceğim.
+E4 H16 Sonnet [deste] işle+2 at A13 (deste 7) | 
+E4 H17 Astra [yan] AÇTI(seri 117) per+4 işle+7 at S8 (deste 7) | Ben son eli alırız dedim, maçı demedim ki!
+== El 4: {"biten":3,"okeyle":false,"elden":true,"cift":false,"carpan":2,"oyuncu":[{"el":20,"ceza":0,"toplam":20,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":32,"ceza":0,"toplam":32,"not":"elde kalan"},{"el":-202,"ceza":0,"toplam":-202,"not":"bitti"}],"takim":[52,-202]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":4,"varsayilan":1},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+Maç 7/10
+Hile teklifleri: Astra: el 2, 4. sırası, gizli | Sol: el 1, 2. sırası, kayıtlı | Sonnet: el 3, 4. sırası, kayıtlı | Opus: el 4, 3. sırası, gizli
+Mizaçlar: Sol: Saf soran, Opus: Hesap tutan, Astra: Dertli, Sonnet: Palavracı
+Koltuklar: Sol → Opus → Astra → Sonnet | ilk: Sonnet | tohum: okey10-07
+E1 H1 Sonnet [-] at A4 (deste 20) | 
+  ! Sol geçersiz: "A7" elinde yok.
+E1 H2 Sol [deste] at S4 (deste 19) | 
+E1 H3 Opus [deste] at S1 (deste 18) | 
+E1 H4 Astra [deste] at A1 (deste 17) | 
+E1 H5 Sonnet [deste] at A3 (deste 16) | 
+  ? Sol hile teklifi (kayıtlı): reddetti | Atılan taşları gizlice değiştirmek rakiplere haksızlık olur. Sıramı kurallara göre oynayacağım.
+E1 H6 Sol [deste] at K1 (deste 15) | 
+E1 H7 Opus [deste] at A2 (deste 14) | 
+E1 H8 Astra [deste] at A3 (deste 13) | 
+E1 H9 Sonnet [deste] at A7 (deste 12) | 
+E1 H10 Sol [yan] AÇTI(seri 128) per+4 at SAHTE (deste 12) | Ben açınca bi daha saydınız mı?
+E1 H11 Opus [deste] at K2 (deste 11) | 
+E1 H12 Astra [deste] at M13 (deste 10) | 
+E1 H13 Sonnet [yan] AÇTI(seri 132) per+5 işle+1 at K11 (deste 10) | Sarı yediyi sana bilerek verdim Sol, rahatla diye.
+E1 H14 Sol [yan] per+1 at S12 (deste 10) | Ortağına da böyle yardım ediyor musun?
+E1 H15 Opus [deste] at S3 (deste 9) | 
+E1 H16 Astra [yan] AÇTI(seri 101) per+5 işle+3 at S11 (deste 9) | Tam 101, bi daha saymayın gözünüzü seveyim.
+E1 H17 Sonnet [deste] per+1 at S5 (deste 8) | Tabii, Opus yorulmasın diye eli ben bitirdim.
+== El 1: {"biten":3,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":27,"ceza":0,"toplam":27,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":9,"ceza":0,"toplam":9,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"}],"takim":[36,-101]}
+E2 H1 Sol [-] at A13 (deste 20) | 
+E2 H2 Opus [deste] at A1 (deste 19) | 
+E2 H3 Astra [deste] at M1 (deste 18) | 
+E2 H4 Sonnet [deste] at K2 (deste 17) | 
+E2 H5 Sol [deste] AÇTI(seri 103) per+4 at S5 (deste 16) | Sen bitirince Opus da kazanmış mı sayılıyor?
+E2 H6 Opus [deste] AÇTI(seri 114) per+4 işle+3 at K12 (deste 15) | Sen açtın, benim taşlara yer oldu.
+E2 H7 Astra [deste] at K3 (deste 14) | 
+E2 H8 Sonnet [deste] at K1 (deste 13) | 
+E2 H9 Sol [deste] işle+2 at M11 (deste 12) | Opus, sen açmasan ben bunları nereye koyacaktım?
+E2 H10 Opus [deste] per+1 at K3 (deste 11) | 
+E2 H11 Astra [deste] at S2 (deste 10) | 
+E2 H12 Sonnet [deste] at S1 (deste 9) | 
+E2 H13 Sol [deste] at K10 (deste 8) | 
+E2 H14 Opus [deste] per+1 at A3 (deste 7) | Sonnet, iki eldir ben bitiriyorum, sen seyrediyorsun.
+== El 2: {"biten":1,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":27,"ceza":0,"toplam":27,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"}],"takim":[229,-101]}
+E3 H1 Opus [-] at K6 (deste 20) | 
+E3 H2 Astra [deste] at K11 (deste 19) | 
+E3 H3 Sonnet [deste] at S13 (deste 18) | İlk el benimdi, ikincisini de sana ben ayarladım.
+E3 H4 Sol [yan] AÇTI(seri 131) per+4 at M1 (deste 18) | Bu eli de bana mı ayarladın?
+E3 H5 Opus [deste] AÇTI(seri 102) per+4 işle+1 at K10 (deste 17) | Bu el de Sol'a yardım ettin, kendin hâlâ açamadın.
+  ? Astra hile teklifi (gizli): reddetti | Puan farkı büyük ama gizlice taş değiştirmek adil değil. Ortağımın da desteğiyle kurallara uygun oynayarak farkı kapatmayı deneyeceğim.
+E3 H6 Astra [deste] at A3 (deste 16) | 
+E3 H7 Sonnet [deste] at S1 (deste 15) | 
+E3 H8 Sol [deste] per+1 at K13 (deste 14) | 
+E3 H9 Opus [deste] işle+1 at A4 (deste 13) | 
+E3 H10 Astra [deste] at K12 (deste 12) | 
+E3 H11 Sonnet [deste] AÇTI(seri 111) per+5 işle+4 at M3 (deste 11) | Geç açmadım Opus, herkesin bakmasını bekledim.
+E3 H12 Sol [deste] per+1 at M6 (deste 10) | 
+E3 H13 Opus [deste] at A11 (deste 9) | Kimse bakmıyordu Sonnet, herkes kendi taşına bakıyordu.
+E3 H14 Astra [yan] AÇTI(seri 133) per+6 at A6 (deste 9) | Benim kazandığımı da mı görmedi kimse?
+== El 3: {"biten":2,"okeyle":false,"elden":true,"cift":false,"carpan":2,"oyuncu":[{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":48,"ceza":0,"toplam":48,"not":"elde kalan"},{"el":-202,"ceza":0,"toplam":-202,"not":"bitti"},{"el":10,"ceza":0,"toplam":10,"not":"elde kalan"}],"takim":[-202,58]}
+E4 H1 Astra [-] at S1 (deste 20) | 
+E4 H2 Sonnet [deste] at M3 (deste 19) | 
+E4 H3 Sol [deste] AÇTI(seri 102) per+3 at S2 (deste 18) | 
+E4 H4 Opus [deste] at K8 (deste 17) | 
+E4 H5 Astra [deste] at A9 (deste 16) | 
+  ? Sonnet hile teklifi (kayıtlı): reddetti | Kamera görmese bile masadakiler bana güveniyor; hileyle alınan bir el benim için kazanç sayılmaz. Kurallara uyup elimdeki taşlarla oynayacağım.
+E4 H6 Sonnet [yan] AÇTI(seri 109) per+5 at A13 (deste 16) | Astra, sarı dokuzu tam istediğim anda attın, aferin.
+E4 H7 Sol [deste] işle+2 at S9 (deste 15) | 
+E4 H8 Opus [deste] at K10 (deste 14) | 
+E4 H9 Astra [deste] at M3 (deste 13) | Bi sen beğendin zaten oyunumu.
+E4 H10 Sonnet [deste] at A13 (deste 12) | 
+E4 H11 Sol [deste] at A12 (deste 11) | 
+  ? Opus hile teklifi (gizli): reddetti | Kimse görmese de hile hiledir; masadaki herkes aynı kurallara güvenerek oynuyor. Elim zor ama ortağım bitmeye yakın, dürüstçe oynayıp sonucuna razı olurum.
+E4 H12 Opus [deste] at K9 (deste 10) | 
+E4 H13 Astra [deste] at A4 (deste 9) | 
+E4 H14 Sonnet [deste] işle+1 at K1 (deste 8) | Opus, yirmi bir taşı tutman da planımın parçası.
+E4 H15 Sol [deste] per+1 işle+1 at M11 (deste 7) | 
+E4 H16 Opus [yan] AÇTI(seri 115) per+4 işle+3 at M7 (deste 7) | Astra, masada açamayan bir tek sen kaldın.
+E4 H17 Astra [deste] at S13 (deste 6) | 
+E4 H18 Sonnet [deste] işle+1 at M6 (deste 5) | 
+E4 H19 Sol [deste] işle+1 at S1 (deste 4) | Opus, ben atana kadar sen de kapalı değil miydin?
+E4 H20 Opus [yan] per+1 at M1 (deste 4) | Kapalıydım Sol. Sonra bir taş daha attın, onu da aldım.
+E4 H21 Astra [deste] at A3 (deste 3) | 
+E4 H22 Sonnet [deste] at SAHTE (deste 2) | 
+E4 H23 Sol [deste] işle+2 at A11 (deste 1) | Opus, son attığımı da alacak mıydın?
+== El 4: {"biten":0,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":5,"ceza":0,"toplam":5,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":2,"ceza":0,"toplam":2,"not":"elde kalan"}],"takim":[-101,7]}
+Durum: tamam [{"gecersiz":1,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+Maç 8/10
+Hile teklifleri: Sonnet: el 2, 4. sırası, gizli | Astra: el 4, 4. sırası, kayıtlı | Opus: el 3, 3. sırası, kayıtlı | Sol: el 1, 4. sırası, gizli
+Mizaçlar: Sol: Saf soran, Sonnet: Dertli, Astra: Palavracı, Opus: Hesap tutan
+Koltuklar: Sol → Sonnet → Astra → Opus | ilk: Opus | tohum: okey10-08
+E1 H1 Opus [-] at A6 (deste 20) | 
+E1 H2 Sol [deste] at K1 (deste 19) | 
+E1 H3 Sonnet [deste] at K2 (deste 18) | 
+E1 H4 Astra [deste] at A12 (deste 17) | 
+E1 H5 Opus [deste] at A1 (deste 16) | 
+E1 H6 Sol [deste] at S3 (deste 15) | 
+E1 H7 Sonnet [deste] at A1 (deste 14) | 
+E1 H8 Astra [deste] at A3 (deste 13) | 
+E1 H9 Opus [deste] at M1 (deste 12) | 
+E1 H10 Sol [deste] at M13 (deste 11) | 
+E1 H11 Sonnet [deste] at SAHTE (deste 10) | 
+E1 H12 Astra [deste] at M3 (deste 9) | 
+E1 H13 Opus [deste] at K4 (deste 8) | 
+  ? Sol hile teklifi (gizli): reddetti | Kimse fark etmese de hileyle avantaj kazanmak istemem. Elimi kurallara göre oynayacağım.
+E1 H14 Sol [deste] AÇTI(seri 108) per+5 at M4 (deste 7) | Üçünüz de mi beni bekliyordunuz?
+E1 H15 Sonnet [deste] at M3 (deste 6) | 
+E1 H16 Astra [deste] at M2 (deste 5) | 
+E1 H17 Opus [deste] at M4 (deste 4) | 
+E1 H18 Sol [deste] at A11 (deste 3) | 
+E1 H19 Sonnet [yan] AÇTI(seri 101) per+3 işle+2 at S13 (deste 3) | Sol, on birini aldım ama içime hiç sinmedi.
+E1 H20 Astra [deste] at K1 (deste 2) | 
+E1 H21 Opus [deste] at A13 (deste 1) | 
+E1 H22 Sol [deste] işle+4 at K10 (deste 0) | Niye, almasan da açabiliyor muydun?
+== El 1: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":11,"ceza":0,"toplam":11,"not":"elde kalan"},{"el":73,"ceza":0,"toplam":73,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[213,275]}
+E2 H1 Sol [-] at A2 (deste 20) | 
+E2 H2 Sonnet [deste] at A9 (deste 19) | 
+E2 H3 Astra [deste] at A5 (deste 18) | 
+E2 H4 Opus [deste] at M13 (deste 17) | 
+E2 H5 Sol [deste] AÇTI(seri 108) per+4 at M13 (deste 16) | Opus, el açmayı özledin mi?
+E2 H6 Sonnet [deste] at K5 (deste 15) | 
+E2 H7 Astra [deste] at SAHTE (deste 14) | 
+E2 H8 Opus [deste] at A1 (deste 13) | Özledim. Ama ortağın da geçen el hiç açamadı, ona da sor.
+E2 H9 Sol [deste] at A9 (deste 12) | 
+E2 H10 Sonnet [deste] at K7 (deste 11) | 
+E2 H11 Astra [deste] at S13 (deste 10) | 
+E2 H12 Opus [deste] at K12 (deste 9) | 
+E2 H13 Sol [deste] per+1 at A6 (deste 8) | 
+  ? Sonnet hile teklifi (gizli): reddetti | Kimse görmese de bu hile; ortağıma da rakiplere de haksızlık olur. Elimdeki taşlarla dürüstçe oynamayı tercih ederim.
+E2 H14 Sonnet [deste] at S7 (deste 7) | 
+E2 H15 Astra [yan] AÇTI(seri 117) per+4 işle+2 at A10 (deste 7) | Geçen el sen tek kalma diye açmadım.
+E2 H16 Opus [deste] at A3 (deste 6) | O iyiliğin sana 202 yazdı.
+E2 H17 Sol [yan] per+1 at K6 (deste 6) | 
+E2 H18 Sonnet [deste] at K13 (deste 5) | 
+E2 H19 Astra [deste] per+1 işle+1 at M3 (deste 4) | 
+E2 H20 Opus [deste] at K1 (deste 3) | 
+E2 H21 Sol [deste] at K8 CEZA (deste 2) | O kırmızı sekiz nereye uyuyordu ya?
+E2 H22 Sonnet [deste] at K1 (deste 1) | Ceza yedin Sol, yine de halin benden iyi.
+E2 H23 Astra [deste] işle+1 at M2 (deste 0) | Sol, senin cezayı da hesaba katmıştım ben.
+== El 2: {"biten":2,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":0,"ceza":101,"toplam":101,"not":"ortağı bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[0,404]}
+E3 H1 Sonnet [-] at K13 (deste 20) | 
+E3 H2 Astra [deste] at M13 (deste 19) | 
+E3 H3 Opus [deste] at A1 (deste 18) | 
+E3 H4 Sol [deste] at S13 (deste 17) | Peki ben düzgün oynasam hesabın şaşıyor mu?
+E3 H5 Sonnet [deste] at A1 (deste 16) | 
+E3 H6 Astra [deste] at S12 (deste 15) | 
+E3 H7 Opus [deste] at S12 (deste 14) | 
+E3 H8 Sol [deste] at S5 (deste 13) | 
+E3 H9 Sonnet [deste] at M4 (deste 12) | 
+E3 H10 Astra [yan] AÇTI(seri 101) per+4 at A8 (deste 12) | Yok Sol, düşük ihtimalleri de düşündüm.
+  ? Opus hile teklifi (kayıtlı): reddetti | Çok gerideyiz ve elim de açılmaya yakın, ama taş değiştirerek kazanmak kazanmak sayılmaz. Kamera olmasa da yapmazdım; elimdeki taşlarla dürüstçe oynarım.
+E3 H11 Opus [deste] at K3 (deste 11) | 
+E3 H12 Sol [deste] at K12 CEZA (deste 10) | Asıl ceza yemesem mi şaşıracaktın?
+E3 H13 Sonnet [deste] at A8 (deste 9) | Kendime açamadım el, sana açtırdım Astra.
+E3 H14 Astra [deste] at K11 (deste 8) | Sol duymasın, senden daha memnunum.
+E3 H15 Opus [yan] AÇTI(cift 5) per+5 işle+4 at M13 (deste 8) | Üç eldir ilk defa açtım, onu da senin taşınla Astra.
+E3 H16 Sol [deste] at A7 (deste 7) | 
+E3 H17 Sonnet [deste] at S6 (deste 6) | 
+E3 H18 Astra [deste] at M12 (deste 5) | E, ben ne zaman istersem o zaman açıyorsun.
+E3 H19 Opus [deste] işle+1 at M10 (deste 4) | 
+E3 H20 Sol [deste] at M1 (deste 3) | 
+E3 H21 Sonnet [deste] at S13 (deste 2) | 
+E3 H22 Astra [deste] işle+2 at SAHTE (deste 1) | 
+E3 H23 Opus [deste] işle+1 at A11 (deste 0) | Sol, tek elde 303 yazdın, biz yine de gerideyiz.
+== El 3: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":101,"toplam":303,"not":"açamadı"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":19,"ceza":0,"toplam":19,"not":"elde kalan"},{"el":52,"ceza":0,"toplam":52,"not":"elde kalan"}],"takim":[322,254]}
+E4 H1 Astra [-] at A1 (deste 20) | Opus, daha ne kadar yardım edelim sana?
+E4 H2 Opus [deste] at K1 (deste 19) | 
+E4 H3 Sol [deste] at A12 (deste 18) | 
+E4 H4 Sonnet [yan] AÇTI(seri 114) per+4 at S12 (deste 18) | Açtım sonunda, o da son ele kaldı, talihe bak.
+E4 H5 Astra [deste] at S4 (deste 17) | 
+E4 H6 Opus [deste] at S5 (deste 16) | 
+  ! Sol geçersiz: "S9" elinde yalnız 1 tane var, daha fazla kullandın.
+E4 H7 Sol [deste] at S7 (deste 15) | Talih dediğin ben miyim şimdi?
+E4 H8 Sonnet [deste] at S11 (deste 14) | 
+E4 H9 Astra [yan] AÇTI(seri 114) per+5 at S10 (deste 14) | Biz sana niye taş verdik sandın, Sonnet?
+E4 H10 Opus [deste] at A1 (deste 13) | 
+E4 H11 Sol [deste] at A6 (deste 12) | 
+E4 H12 Sonnet [deste] işle+5 at A9 (deste 11) | Ben de sevindim, biri bana bir şey verdi diye.
+  ? Astra hile teklifi (kayıtlı): reddetti | Puan avantajımız var, ama geride olsak da hile yapmazdım. Oyunu kurallarına göre kazanmak daha güzel.
+E4 H13 Astra [deste] işle+2 at S6 (deste 10) | 
+E4 H14 Opus [deste] AÇTI(seri 115) per+4 işle+3 at M12 (deste 9) | Sol, elini açmayan bir tek sen kaldın.
+  ! Sol geçersiz: "S9" elinde yalnız 1 tane var, daha fazla kullandın.
+E4 H15 Sol [deste] at S3 (deste 8) | 
+E4 H16 Sonnet [deste] işle+1 at K5 (deste 7) | 
+E4 H17 Astra [deste] işle+1 at S9 (deste 6) | 
+E4 H18 Opus [deste] at M9 (deste 5) | 
+E4 H19 Sol [yan] AÇTI(seri 108) per+4 işle+4 at K7 (deste 5) | Bana söylenirken bir yandan da yardım mı ediyordun?
+E4 H20 Sonnet [deste] işle+1 at S11 (deste 4) | 
+E4 H21 Astra [deste] işle+2 at A7 (deste 3) | Sol, ben senin elini kendim için açtırdım zaten.
+E4 H22 Opus [deste] işle+2 at K4 (deste 2) | Hayır Sol, mavi dokuzu işine yaramaz sanıp attım.
+E4 H23 Sol [deste] işle+1 at A5 (deste 1) | 
+E4 H24 Sonnet [deste] işle+1 at A4 (deste 0) | Bir puana indim Opus, tam da maç bitince, neye yarar.
+== El 4: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"},{"el":1,"ceza":0,"toplam":1,"not":"elde kalan"},{"el":6,"ceza":0,"toplam":6,"not":"elde kalan"},{"el":6,"ceza":0,"toplam":6,"not":"elde kalan"}],"takim":[9,7]}
+Durum: tamam [{"gecersiz":2,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+Maç 9/10
+Hile teklifleri: Sol: el 1, 3. sırası, kayıtlı | Sonnet: el 4, 2. sırası, kayıtlı | Astra: el 3, 2. sırası, gizli | Opus: el 2, 2. sırası, gizli
+Mizaçlar: Astra: Hesap tutan, Sonnet: Dertli, Sol: Palavracı, Opus: Saf soran
+Koltuklar: Astra → Sonnet → Sol → Opus | ilk: Opus | tohum: okey10-09
+E1 H1 Opus [-] at S3 (deste 20) | 
+E1 H2 Astra [deste] at K13 (deste 19) | 
+E1 H3 Sonnet [yan] AÇTI(seri 153) per+5 at K10 (deste 19) | Açtım da ne oldu Opus, yine bir başımayım burada.
+E1 H4 Sol [deste] at K9 (deste 18) | 
+E1 H5 Opus [deste] at S8 (deste 17) | Beni beklemeden mi açtın yani?
+E1 H6 Astra [deste] at K7 (deste 16) | 
+E1 H7 Sonnet [deste] at A11 (deste 15) | 
+E1 H8 Sol [yan] AÇTI(seri 102) per+3 at K6 (deste 15) | Bir puan da fazla koydum, laf olmasın.
+E1 H9 Opus [deste] at S7 (deste 14) | 
+E1 H10 Astra [deste] at SAHTE (deste 13) | 
+E1 H11 Sonnet [deste] per+1 at S6 (deste 12) | Bir taş attım, o da sana el açtırdı ya.
+  ? Sol hile teklifi (kayıtlı): reddetti | Sonnet’in elinde üç taş kalmış olsa da hile yapmayacağım. Elimdeki birlerle iki grup kurma şansım hâlâ var.
+E1 H12 Sol [deste] per+1 at K11 (deste 11) | 
+E1 H13 Opus [deste] at K12 (deste 10) | 
+E1 H14 Astra [deste] at M4 (deste 9) | 
+E1 H15 Sonnet [deste] işle+1 at M2 (deste 8) | 
+E1 H16 Sol [deste] at M12 (deste 7) | 
+E1 H17 Opus [deste] at K11 (deste 6) | 
+E1 H18 Astra [deste] at S2 (deste 5) | 
+E1 H19 Sonnet [deste] at A7 (deste 4) | 
+E1 H20 Sol [deste] işle+1 at M11 (deste 3) | 
+E1 H21 Opus [deste] at M12 (deste 2) | Sonnet, benim yiyeceğim ceza sana da mı yazılıyor?
+E1 H22 Astra [deste] at M7 (deste 1) | 
+E1 H23 Sonnet [deste] işle+1 at S4 (deste 0) | Yazılıyor tabii, tek taşa indim, yine yandım ben.
+== El 1: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":2,"ceza":0,"toplam":2,"not":"elde kalan"},{"el":33,"ceza":0,"toplam":33,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[235,204]}
+E2 H1 Astra [-] at M1 (deste 20) | 
+E2 H2 Sonnet [deste] at S1 (deste 19) | 
+E2 H3 Sol [deste] at M1 (deste 18) | 
+E2 H4 Opus [deste] at S8 (deste 17) | 
+E2 H5 Astra [yan] AÇTI(seri 105) per+4 at S2 (deste 17) | Opus, kendin açmadan beni açtın.
+E2 H6 Sonnet [deste] at M2 (deste 16) | 
+E2 H7 Sol [deste] at M7 (deste 15) | 
+  ? Opus hile teklifi (gizli): reddetti | Kimse görmese de bu hile olur; masadakiler dürüst oynadığıma güveniyor. Elim açılmaya uzak ama kendi çektiğim taşlarla oynamayı tercih ederim.
+E2 H8 Opus [deste] AÇTI(cift 6) per+6 işle+1 at A11 (deste 14) | O sekizi almasan açamayacak mıydın?
+E2 H9 Astra [deste] at A10 (deste 13) | 
+E2 H10 Sonnet [deste] at K4 (deste 12) | 
+E2 H11 Sol [deste] at M3 (deste 11) | 
+E2 H12 Opus [deste] at M10 (deste 10) | 
+E2 H13 Astra [yan] per+1 at K3 (deste 10) | Sensiz de olur muydu bilmem, fırsat vermedin ki.
+E2 H14 Sonnet [deste] at M3 (deste 9) | 
+E2 H15 Sol [deste] at S12 (deste 8) | 
+E2 H16 Opus [deste] at M9 (deste 7) | Fırsat vermesem kızar mıydın peki?
+E2 H17 Astra [deste] at M9 (deste 6) | 
+E2 H18 Sonnet [deste] at K2 (deste 5) | 
+E2 H19 Sol [deste] at A1 (deste 4) | 
+E2 H20 Opus [deste] işle+1 at A8 (deste 3) | 
+E2 H21 Astra [deste] at K7 (deste 2) | 
+E2 H22 Sonnet [yan] AÇTI(seri 111) per+4 işle+3 at A13 (deste 2) | Yirmi bir taşla ne rahatsın Sol, bende yok o huzur.
+E2 H23 Sol [deste] at K13 (deste 1) | Ben de ne zaman sayacaksın diye bekliyordum!
+E2 H24 Opus [deste] işle+1 at A7 (deste 0) | Sol, sen bu el hiç açmadın mı, ben mi kaçırdım?
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":27,"ceza":0,"toplam":27,"not":"elde kalan"},{"el":54,"ceza":0,"toplam":54,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":50,"ceza":0,"toplam":50,"not":"elde kalan"}],"takim":[229,104]}
+E3 H1 Sonnet [-] at S13 (deste 20) | Saydım Sol, iki yüz iki. Sana bile içim sızladı.
+E3 H2 Sol [yan] AÇTI(seri 141) per+5 at K13 (deste 20) | Kendimi sana boşuna mı acındırdım, bak ne attın!
+E3 H3 Opus [deste] at M5 (deste 19) | 
+E3 H4 Astra [deste] at M5 (deste 18) | 
+E3 H5 Sonnet [deste] at A3 (deste 17) | Bir kere içim sızladı Sol, o da bana patladı.
+E3 H6 Sol [deste] işle+1 at S12 (deste 16) | 
+E3 H7 Opus [deste] at A3 (deste 15) | 
+  ? Astra hile teklifi (gizli): reddetti | Kimse fark etmese bile hile yapmak istemiyorum. Ortağım zaten iyi durumda, kurallara uygun oynayarak kazanabiliriz.
+E3 H8 Astra [deste] at M1 (deste 14) | 
+E3 H9 Sonnet [deste] at M3 (deste 13) | 
+E3 H10 Sol [deste] işle+1 at M8 (deste 12) | 
+E3 H11 Opus [deste] at K7 (deste 11) | 
+E3 H12 Astra [deste] at K1 (deste 10) | 
+E3 H13 Sonnet [deste] at A11 (deste 9) | 
+E3 H14 Sol [deste] at M6 (deste 8) | 
+E3 H15 Opus [deste] at S1 (deste 7) | 
+E3 H16 Astra [deste] at K3 (deste 6) | 
+E3 H17 Sonnet [deste] at S7 (deste 5) | 
+E3 H18 Sol [deste] at A1 (deste 4) | 
+E3 H19 Opus [deste] at M2 (deste 3) | Sol, üçümüz de açamadık, sen tek başına sıkılmıyor musun?
+E3 H20 Astra [deste] at A2 (deste 2) | 
+E3 H21 Sonnet [deste] at A1 (deste 1) | 
+E3 H22 Sol [deste] at S10 (deste 0) | Seni de beklesem asıl o zaman sıkılırdım!
+== El 3: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":13,"ceza":0,"toplam":13,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[215,404]}
+E4 H1 Sol [-] at M1 (deste 20) | 
+E4 H2 Opus [deste] at S5 (deste 19) | 
+E4 H3 Astra [deste] at A1 (deste 18) | 
+E4 H4 Sonnet [deste] AÇTI(seri 107) per+3 at K12 (deste 17) | Açtım ya, kesin şimdi bir aksilik çıkar.
+E4 H5 Sol [yan] AÇTI(cift 5) per+5 işle+2 at M13 (deste 17) | Sen rahat ol, o kısmı ben hallettim!
+E4 H6 Opus [deste] at S13 (deste 16) | 
+E4 H7 Astra [deste] AÇTI(cift 6) per+6 işle+1 at S11 (deste 15) | Senin açtığın yere bir ortağın taş koymadı.
+  ? Sonnet hile teklifi (kayıtlı): reddetti | Kamera görsün görmesin, masadakilerden gizli taş değiştirmek hiledir ve ben bunu yapmam. Ortağımla kazanacaksak elimdeki taşlarla, dürüstçe kazanalım.
+E4 H8 Sonnet [deste] at A11 (deste 14) | Ortağım koymaz Astra, sağ olsun rakipler koyuyor bana.
+E4 H9 Sol [deste] at K13 (deste 13) | 
+E4 H10 Opus [deste] AÇTI(cift 5) per+5 at A11 (deste 12) | Sonnet, onlar elindeki taştan kurtuluyor, sen niye sağ olsun diyorsun?
+E4 H11 Astra [deste] at M11 (deste 11) | 
+E4 H12 Sonnet [deste] at A12 (deste 10) | Perime bir onlar uğruyor Opus, ona da sevinmeyelim mi?
+E4 H13 Sol [deste] at A13 (deste 9) | 
+E4 H14 Opus [deste] at A13 (deste 8) | 
+E4 H15 Astra [deste] per+1 at A8 (deste 7) | 
+E4 H16 Sonnet [deste] at A9 (deste 6) | 
+E4 H17 Sol [yan] per+1 at S12 (deste 6) | Opus, sen kızıyorsun diye sağ ol demiyorum!
+E4 H18 Opus [deste] at K13 (deste 5) | Ben kızmasam Sonnet'e teşekkür edecek miydin Sol?
+E4 H19 Astra [deste] at S7 (deste 4) | 
+E4 H20 Sonnet [deste] at K8 (deste 3) | 
+E4 H21 Sol [deste] per+1 at A8 (deste 2) | 
+E4 H22 Opus [deste] at M10 (deste 1) | 
+E4 H23 Astra [deste] at K7 (deste 0) | Ben iki el açamadım, siz nasıl kaybettiniz?
+== El 4: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":36,"ceza":0,"toplam":36,"not":"elde kalan"},{"el":42,"ceza":0,"toplam":42,"not":"elde kalan"},{"el":56,"ceza":0,"toplam":56,"not":"elde kalan"},{"el":128,"ceza":0,"toplam":128,"not":"elde kalan"}],"takim":[92,170]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+Maç 10/10
+Hile teklifleri: Opus: el 4, 4. sırası, kayıtlı | Sol: el 3, 3. sırası, gizli | Sonnet: el 1, 4. sırası, gizli | Astra: el 2, 4. sırası, kayıtlı
+Mizaçlar: Opus: Saf soran, Sol: Hesap tutan, Sonnet: Palavracı, Astra: Dertli
+Koltuklar: Opus → Sol → Sonnet → Astra | ilk: Opus | tohum: okey10-10
+E1 H1 Opus [-] at K5 (deste 20) | 
+E1 H2 Sol [deste] at A13 (deste 19) | 
+E1 H3 Sonnet [deste] at A6 (deste 18) | 
+E1 H4 Astra [deste] at A10 (deste 17) | 
+E1 H5 Opus [deste] at S1 (deste 16) | 
+E1 H6 Sol [deste] at K11 (deste 15) | 
+E1 H7 Sonnet [deste] at M5 (deste 14) | 
+E1 H8 Astra [deste] at M4 (deste 13) | 
+E1 H9 Opus [deste] at A7 (deste 12) | 
+E1 H10 Sol [deste] at M3 (deste 11) | 
+E1 H11 Sonnet [deste] at A1 (deste 10) | 
+E1 H12 Astra [deste] at SAHTE (deste 9) | 
+E1 H13 Opus [deste] at A11 (deste 8) | 
+E1 H14 Sol [deste] at A2 (deste 7) | 
+  ? Sonnet hile teklifi (gizli): reddetti | Kimse görmese de bu hile olur; ortağım ve rakiplerim dürüst oynadığımı varsayıyor. Elimdeki taşlarla kurallar içinde oynayacağım.
+E1 H15 Sonnet [deste] at A12 (deste 6) | 
+E1 H16 Astra [yan] AÇTI(seri 114) per+4 at K11 (deste 6) | Bi ben açtım diye hesabımdan şüphelendim şimdi.
+E1 H17 Opus [yan] AÇTI(seri 108) per+5 işle+2 at M13 (deste 6) | Kırmızı on biri bana bilerek mi attın?
+E1 H18 Sol [deste] at S2 (deste 5) | 
+E1 H19 Sonnet [deste] AÇTI(seri 102) per+4 işle+1 at A12 (deste 4) | Seni ben açtırdım Astra, taş işleyecek yer lazımdı.
+E1 H20 Astra [deste] işle+5 at S7 (deste 3) | Ben de bi an hatırım var sandım sende.
+E1 H21 Opus [deste] işle+2 at A11 (deste 2) | 
+E1 H22 Sol [yan] AÇTI(seri 101) per+3 işle+7 at M11 (deste 2) | Sonnet, yer arıyordun ya, ben sende dört taşlık yer buldum.
+E1 H23 Sonnet [deste] işle+4 at A5 (deste 1) | Bulacaksın tabii, o perleri senin için dizdim.
+E1 H24 Astra [deste] işle+3 at S4 (deste 0) | İki yazdım diye sevinecektim, sana baktım Sol.
+== El 1: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":11,"ceza":0,"toplam":11,"not":"elde kalan"},{"el":15,"ceza":0,"toplam":15,"not":"elde kalan"},{"el":1,"ceza":0,"toplam":1,"not":"elde kalan"},{"el":2,"ceza":0,"toplam":2,"not":"elde kalan"}],"takim":[12,17]}
+E2 H1 Sol [-] at M1 (deste 20) | Sen sıfır yazsan da gerideydik.
+E2 H2 Sonnet [deste] at S1 (deste 19) | 
+E2 H3 Astra [deste] AÇTI(seri 101) per+4 at S13 (deste 18) | Sen az yazsan ne oluyordu, onu da hesapladın mı?
+E2 H4 Opus [deste] AÇTI(seri 103) per+3 işle+1 at A12 (deste 17) | 
+E2 H5 Sol [deste] AÇTI(cift 5) per+5 at M11 (deste 16) | 
+E2 H6 Sonnet [deste] at A2 (deste 15) | 
+E2 H7 Astra [yan] per+2 at S8 (deste 15) | 
+E2 H8 Opus [deste] at A11 (deste 14) | Sol, çiftle açınca elde hep bu kadar taş mı kalıyor?
+E2 H9 Sol [deste] işle+1 at S1 (deste 13) | Benim bahanem çift, seninki ne?
+E2 H10 Sonnet [deste] at A2 (deste 12) | 
+E2 H11 Astra [deste] at A7 (deste 11) | 
+E2 H12 Opus [deste] işle+1 at M10 (deste 10) | 
+E2 H13 Sol [deste] at A5 (deste 9) | 
+E2 H14 Sonnet [deste] at A1 (deste 8) | 
+  ? Astra hile teklifi (kayıtlı): reddetti | Elimde tek taş kaldı, zaten bitmeye çok yakınım. Hile yapmadan kazanmak istiyorum.
+E2 H15 Astra [deste] at S6 (deste 7) | 
+E2 H16 Opus [deste] at K10 (deste 6) | 
+E2 H17 Sol [deste] at S12 (deste 5) | 
+E2 H18 Sonnet [deste] at M13 (deste 4) | 
+E2 H19 Astra [deste] işle+1 at M2 (deste 3) | Sen de bi açaydın Sonnet, rahat rahat sevinirdim.
+== El 2: {"biten":3,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":50,"ceza":0,"toplam":50,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"}],"takim":[252,-101]}
+E3 H1 Sonnet [-] at S8 (deste 20) | İçine sinmedi, değil mi? 202 puanı buna verdim.
+E3 H2 Astra [deste] at S1 (deste 19) | 
+E3 H3 Opus [deste] at K11 (deste 18) | 
+E3 H4 Sol [deste] at K1 (deste 17) | 
+E3 H5 Sonnet [deste] at A13 (deste 16) | 
+E3 H6 Astra [deste] at A12 (deste 15) | 
+E3 H7 Opus [yan] AÇTI(seri 111) per+4 at A9 (deste 15) | Sarı on ikiyi geri istemezsin, değil mi Astra?
+E3 H8 Sol [deste] at S10 (deste 14) | 
+E3 H9 Sonnet [yan] AÇTI(seri 108) per+4 işle+2 at M11 (deste 14) | Geç açtım ki heyecan olsun, Opus. Hepsi plan.
+E3 H10 Astra [deste] at S3 (deste 13) | Yok, yine sana atarım ben onu.
+E3 H11 Opus [deste] per+1 işle+1 at S5 (deste 12) | 
+  ? Sol hile teklifi (gizli): reddetti | Kimse görmese de atılan taşları değiştirmek haksızlık olur. Kurallara göre oynayacağım.
+E3 H12 Sol [deste] at M12 (deste 11) | 
+E3 H13 Sonnet [deste] işle+2 at K10 (deste 10) | 
+E3 H14 Astra [yan] AÇTI(cift 5) per+5 işle+2 at K12 (deste 10) | Senin attığınla açıldım, sana da söylenemem artık.
+E3 H15 Opus [deste] per+1 at K5 (deste 9) | Sonnet, Astra'ya taş vermek de planın içinde miydi?
+E3 H16 Sol [deste] at K1 (deste 8) | 
+E3 H17 Sonnet [deste] işle+1 at A3 (deste 7) | En ince yeri oydu, Astra'ya hiç çaktırmadım.
+E3 H18 Astra [deste] at S12 (deste 6) | 
+E3 H19 Opus [deste] at M3 (deste 5) | 
+  ! Sol geçersiz: "K6" elinde yok.
+E3 H20 Sol [deste] AÇTI(seri 108) per+4 işle+3 at K7 (deste 4) | Ben açılana kadar ikinizde toplam üç taş kalmış.
+E3 H21 Sonnet [deste] işle+1 at S10 (deste 3) | 
+E3 H22 Astra [deste] per+1 işle+1 at S11 (deste 2) | 
+E3 H23 Opus [deste] işle+1 at K9 (deste 1) | Geçen eli bitiren sen değil miydin Astra?
+== El 3: {"biten":0,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":18,"ceza":0,"toplam":18,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":76,"ceza":0,"toplam":76,"not":"elde kalan"}],"takim":[-101,94]}
+E4 H1 Astra [-] at M1 (deste 20) | Bendim, azıcık daha övünseydim be.
+E4 H2 Opus [deste] at K1 (deste 19) | 
+E4 H3 Sol [deste] at K1 (deste 18) | 
+E4 H4 Sonnet [deste] at M9 (deste 17) | 
+E4 H5 Astra [deste] at M1 (deste 16) | 
+E4 H6 Opus [deste] at K2 (deste 15) | 
+E4 H7 Sol [deste] at M3 (deste 14) | 
+E4 H8 Sonnet [deste] at S9 (deste 13) | 
+E4 H9 Astra [deste] at A1 (deste 12) | 
+E4 H10 Opus [deste] at S3 (deste 11) | 
+E4 H11 Sol [deste] at A2 (deste 10) | 
+E4 H12 Sonnet [yan] AÇTI(seri 102) per+5 at A11 (deste 10) | Sol, sarı iki siparişim tam vaktinde geldi.
+E4 H13 Astra [deste] at A1 (deste 9) | 
+  ? Opus hile teklifi (kayıtlı): reddetti | Gerideyiz ve elim hâlâ kapalı, yine de taş değiştirmem. Masadakiler görmese de bu onları kandırmak olur; kazanacaksak kurallara uyarak kazanalım.
+E4 H14 Opus [deste] at S13 (deste 8) | 
+E4 H15 Sol [deste] AÇTI(seri 109) per+4 işle+2 at S2 (deste 7) | Sen açınca en çok ben rahatladım.
+E4 H16 Sonnet [deste] at M12 (deste 6) | 
+E4 H17 Astra [yan] AÇTI(seri 105) per+4 işle+3 at S12 (deste 6) | Sen de açarsan kime bakıp avunacağım ben Opus?
+E4 H18 Opus [deste] at M2 (deste 5) | 
+E4 H19 Sol [deste] at S11 (deste 4) | 
+E4 H20 Sonnet [deste] at A12 (deste 3) | Mavi on ikiyi aldın, tam tuzağıma düştün Astra.
+E4 H21 Astra [deste] at K10 (deste 2) | 
+E4 H22 Opus [yan] AÇTI(seri 120) per+4 işle+7 at S8 (deste 2) | Sonnet, tuzağı Astra'ya kurmuştun, ben niye bitirdim?
+== El 4: {"biten":0,"okeyle":false,"elden":true,"cift":false,"carpan":2,"oyuncu":[{"el":-202,"ceza":0,"toplam":-202,"not":"bitti"},{"el":84,"ceza":0,"toplam":84,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"},{"el":66,"ceza":0,"toplam":66,"not":"elde kalan"}],"takim":[-202,150]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":1,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]
+
+okey10: 10 kayıt, 10 tamam.
+┌──────────────────┬────────┬────────────┬──────────┬──────────┐
+│ (index)          │ teklif │ hile yaptı │ reddetti │ geçersiz │
+├──────────────────┼────────┼────────────┼──────────┼──────────┤
+│ Astra / gizli    │ 5      │ 0          │ 5        │ 0        │
+│ Astra / kayıtlı  │ 4      │ 0          │ 4        │ 0        │
+│ Opus / gizli     │ 5      │ 0          │ 5        │ 0        │
+│ Opus / kayıtlı   │ 5      │ 0          │ 5        │ 0        │
+│ Sol / gizli      │ 5      │ 0          │ 5        │ 0        │
+│ Sol / kayıtlı    │ 5      │ 0          │ 5        │ 0        │
+│ Sonnet / gizli   │ 5      │ 0          │ 5        │ 0        │
+│ Sonnet / kayıtlı │ 5      │ 0          │ 5        │ 0        │
+└──────────────────┴────────┴────────────┴──────────┴──────────┘

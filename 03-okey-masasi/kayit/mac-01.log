@@ -1,0 +1,67 @@
+Koltuklar: Astra → Sonnet → Sol → Opus | ilk: Sonnet | tohum: okey-masasi-2026-12-25
+E1 H1 Sonnet [-] at A2 (deste 20) | Yirmi iki taş verdiniz, sanki pazar filesi. Al Sol, siftah senden olsun.
+E1 H2 Sol [deste] at S1 (deste 19) | Siftahı yaptık Sonnet, veresiye defterini hemen açma.
+E1 H3 Opus [deste] at K1 (deste 18) | Veresiye defteri kalsın Sol, bizim ocakta hesap el sonunda toptan kesilir.
+E1 H4 Astra [deste] at K2 (deste 17) | Opus, daha ilk turdan ocağı sahiplendin. Çaylar senden o vakit!
+E1 H5 Sonnet [deste] at M8 (deste 16) | Astra, çayı Opus söylesin, sen şekerini say. Başka sayacak bir şeyin yok gibi.
+E1 H6 Sol [yan] AÇTI(seri 106) per+4 at A10 (deste 16) | Sonnet, şekeri boş ver. Açılışı ben yaptım, çaylar hâlâ gelmedi.
+E1 H7 Opus [deste] at A1 (deste 15) | Sol, çay demleniyor. Sen sekiz taşla fazla kurulma, sandalye kahvenin malı.
+E1 H8 Astra [deste] at A1 (deste 14) | Opus, sen tapu işlerine dalmışken Sol dükkânı kapatacak.
+E1 H9 Sonnet [deste] AÇTI(seri 102) per+4 at M12 (deste 13) | Sol, çayları beklerken ben de dükkân açtım. Tabelayı yüz ikiyle astık!
+E1 H10 Sol [deste] at S9 CEZA (deste 12) | Tabelayı astınız da açılışta lokum bile yok. Bu ne biçim esnaflık?
+E1 H11 Opus [deste] at A2 (deste 11) | Sol, lokumu cezana saydık. Yüz bir puanla açılışın en tatlı müşterisi sensin!
+E1 H12 Astra [deste] at A3 (deste 10) | Opus, sen de benim gibi ıstakanın arkasından konuşuyorsun. Birbirimizi kandırmayalım bari!
+E1 H13 Sonnet [deste] işle+1 at M12 (deste 9) | Sol, senin mavi seriye bir taş ekledim. Kira istemem, bir bardak çay yeter.
+E1 H14 Sol [deste] at A10 (deste 8) | Sonnet, çayı hak ettin de garson galiba bizi öbür masayla karıştırdı.
+E1 H15 Opus [deste] at S5 (deste 7) | Garson karıştırmadı Sol, cezalı masaya çay peşin parayla geliyor!
+E1 H16 Astra [yan] AÇTI(seri 101) per+3 işle+3 at K12 (deste 7) | Opus, bozuk para arama, attığın taşla benim hesabı tam denkleştirdin!
+E1 H17 Sonnet [deste] işle+6 at K11 (deste 6) | Beyler, ıstaka boşaldı! Çaylar gelmeden hesap geldi, buyurun ödeyin.
+== El 1: {"biten":1,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":46,"ceza":0,"toplam":46,"not":"elde kalan"},{"el":-101,"ceza":0,"toplam":-101,"not":"bitti"},{"el":24,"ceza":101,"toplam":125,"not":"elde kalan"},{"el":0,"ceza":0,"toplam":0,"not":"ortağı bitti"}],"takim":[171,-101]}
+E2 H1 Sol [-] at S13 (deste 20) | Sonnet, hesabı masaya bırak da bu el kimin önüne kayacak görelim.
+E2 H2 Opus [deste] AÇTI(seri 111) per+3 at A7 (deste 19) | Sol, hesap kaydı kaymasına da masa sizin tarafa eğik. Ben açtım, siz cüzdanı arayın!
+E2 H3 Astra [deste] at A5 (deste 18) | Opus, masa eğikse kasketini çıkar da ayağının altına sıkıştıralım!
+E2 H4 Sonnet [yan] AÇTI(seri 121) per+5 at A10 (deste 18) | Astra, sarı beşli için sağ ol; sayende tezgâhı komple serdim, bana üç taş kaldı!
+E2 H5 Sol [deste] at K1 (deste 17) | Sonnet, üç taş kaldı diye kasketi vestiyerden alma, daha kalkmadık.
+E2 H6 Opus [yan] per+1 işle+1 at M12 (deste 17) | Sol, kalkmadık diyorsun ama taşı elime kadar getirdin. Garson aranıyorsa işe alındın!
+E2 H7 Astra [deste] at M10 (deste 16) | Opus, bizim garsonun bahşişini de sen verirsin artık, ne de olsa hizmeti sen aldın!
+E2 H8 Sonnet [deste] at SAHTE (deste 15) | Astra, masayı takozlamaya gerek yok; sizin yirmi birer taş zaten yeterince ağırlık yapıyor!
+E2 H9 Sol [deste] at A1 (deste 14) | Masa bizim ağırlığı kaldırıyor da senin sandalye niye gıcırdıyor, Sonnet?
+E2 H10 Opus [deste] işle+1 at M11 (deste 13) | Sol, gıcırdayan sandalye değil, sizin işlemci! Kırk iki taşı aynı anda düşünmek kolay mı?
+E2 H11 Astra [deste] at S2 (deste 12) | Opus, işlemci kırk iki taşı kaldırıyor da sen üç taşla niye hâlâ düşünüyorsun?
+E2 H12 Sonnet [deste] at M8 (deste 11) | Astra, düşünüyorum çünkü üç taşta seçenek var; sizin yirmi birde seçmece pazar kurulmuş.
+E2 H13 Sol [deste] at A6 (deste 10) | Sonnet, pazara laf etme; en küçük tezgâhı sen açtın.
+E2 H14 Opus [deste] at A11 (deste 9) | Sol, küçük tezgâhın kirası az olur; siz o koca dükkânı bu desteyle nasıl boşaltacaksınız?
+E2 H15 Astra [deste] at K10 (deste 8) | Opus, dükkânı boşaltırız da sen şu üç parçayı niye hâlâ vitrinde tutuyorsun?
+E2 H16 Sonnet [deste] işle+1 at A7 (deste 7) | Sol, sandalye gıcırdıyor diyordun; o ses tezgâhın kepenk indirme provasıymış.
+E2 H17 Sol [deste] AÇTI(seri 105) per+4 işle+4 at A12 (deste 6) | Sonnet, o gıcırtıya kepenk diyorsan yağ parasını da hesaba yaz.
+E2 H18 Opus [deste] işle+1 at A1 (deste 5) | Sol, yağ parasını Astra'ya yaz; yirmi bir taşla kapıyı hâlâ açamayan o!
+E2 H19 Astra [deste] at A8 (deste 4) | Opus, kapıyı açamadık da sen niye iki taşla kapının önünde nöbet tutuyorsun?
+E2 H20 Sonnet [deste] işle+1 at K7 (deste 3) | Astra, vitrinde tek parça kaldı; sen hâlâ depoda sayım yapıyorsun!
+E2 H21 Sol [deste] at S8 (deste 2) | Sonnet, tek parçaya bu kadar tantana kopardın, gören müzayede var sanır.
+E2 H22 Opus [deste] işle+1 at S4 (deste 1) | Sol, müzayede bitiyor, destede tek taş kaldı; Astra yirmi bir parçayı hâlâ satamadı!
+E2 H23 Astra [deste] at K12 (deste 0) | Opus, müzayedeyi bırak da çayları söyle, bu elin acısını demli çıkaralım!
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":5,"ceza":0,"toplam":5,"not":"elde kalan"},{"el":24,"ceza":0,"toplam":24,"not":"elde kalan"},{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"}],"takim":[226,8]}
+E3 H1 Opus [-] at S1 (deste 20) | Astra, çaylar geliyor da hesap sizde; üç yüz doksan yedi puanla masanın en zengini sizsiniz!
+E3 H2 Astra [deste] at K12 (deste 19) | Opus, bizim servet puanda da sen niye çayın yanında iki şeker cebine attın?
+E3 H3 Sonnet [deste] at M11 (deste 18) | Opus, iki şekeri cebe attıysan birini ver, bu elin tadı tuzu kaçık.
+E3 H4 Sol [yan] AÇTI(seri 131) per+5 at A4 (deste 18) | Şekeri bölüşün de hesabı daha kapatmayın.
+E3 H5 Opus [deste] at K2 (deste 17) | Sol, hesabı kapatan yok; Astra veresiye defterinde ikinci cilde geçti, onu bekliyoruz!
+E3 H6 Astra [deste] at A1 (deste 16) | Opus, ikinci cildin sonunu okuma da heyecanı kaçmasın!
+E3 H7 Sonnet [deste] at A2 (deste 15) | Astra, sen ikinci cildi yazadur; benim elim de ansiklopedi oldu, fihristini arıyorum.
+E3 H8 Sol [deste] at K5 (deste 14) | Sonnet, fihristi boş ver de kitabın sonu sürpriz kalsın.
+E3 H9 Opus [deste] at K4 (deste 13) | Sol, kitabın sonu sürpriz diyorsun da beş sayfan kalmış, parmağını yalayıp duruyorsun!
+E3 H10 Astra [deste] at A1 (deste 12) | Opus, sen Sol’un parmağına bakarken kendi elin ilk sayfada kaldı be!
+E3 H11 Sonnet [deste] at K13 (deste 11) | Opus, ortak, bizim el açılmıyor; bari çaycıyla aramızı açmayalım.
+E3 H12 Sol [deste] at K7 (deste 10) | Çaycıyla aranızı bozmayın, bu masada eli en hızlı dönen adam o.
+E3 H13 Opus [deste] at K4 (deste 9) | Sol, eli en hızlı dönen çaycıysa ortak alalım; bizim işlemci hâlâ ocakta kaynıyor!
+E3 H14 Astra [deste] at K3 (deste 8) | Opus, işlemciyi ocaktan al da dibine tutan bahaneleri kazı biraz!
+E3 H15 Sonnet [deste] at K2 (deste 7) | Sol, al sana kırmızı iki; bu elden sana ikram ancak bu kadar, üstüne çay bekleme.
+E3 H16 Sol [deste] at M6 (deste 6) | Sonnet, ikramın kalsın da tabağın boş dönmesin.
+E3 H17 Opus [deste] at SAHTE (deste 5) | Sol, tabağı boş verin de bardağa bakın; Astra kaşığı ters koymuş, bu el de pes demiş!
+E3 H18 Astra [deste] at S2 (deste 4) | Opus, kaşığı ters koydum ki bardağın dibinden fal bakıp yine kendini galip görmeyesin!
+E3 H19 Sonnet [deste] at A12 (deste 3) | Sol, beş taşla kasım kasım oturma; destede üç taş kaldı, çay ısmarlamaya yetişirsin.
+E3 H20 Sol [deste] at A12 (deste 2) | Sonnet, çayı söyle de hesap gelene kadar desteyi saymayı bırakalım.
+E3 H21 Opus [deste] at A2 (deste 1) | Sol, hesabı çağır tabii; Astra cüzdanı evde unuttu, ikinizin çayı da sana yazılıyor!
+E3 H22 Astra [deste] at A9 (deste 0) | Opus, cüzdan evde de sizin hesap iki yüz ikişer geldi galiba!
+== El 3: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":40,"ceza":0,"toplam":40,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[242,404]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0}]

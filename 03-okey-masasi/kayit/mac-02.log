@@ -1,0 +1,101 @@
+Mizaçlar: Opus: Huysuz emekli, Astra: Saf iyimser, Sonnet: Mahalle esnafı, Sol: Lafı gediğine koyan
+Koltuklar: Opus → Astra → Sonnet → Sol | ilk: Opus | tohum: okey-masasi-mac-02
+E1 H1 Opus [-] at S12 (deste 20) | 
+E1 H2 Astra [yan] AÇTI(seri 126) per+4 at K8 (deste 20) | Opus, daha ilk taşımdan yüzümü güldürdün be, seninle komşuluk güzelmiş!
+E1 H3 Sonnet [yan] AÇTI(seri 123) per+3 işle+2 at K12 (deste 20) | Komşuluk böyle olur Astra: sen kapıya bıraktın, ben içeri alıp bütün sofrayı kurdum!
+E1 H4 Sol [deste] at S5 (deste 19) | 
+E1 H5 Opus [deste] at K1 (deste 18) | Eskiden komşu komşudan utanırdı Astra, sen daha ilk günden bahçe duvarını yıkmışsın!
+E1 H6 Astra [deste] per+1 işle+1 at K8 (deste 17) | Sonnet, senin kırmızıların başına bir de ben geçtim, şimdi tam takım olduk!
+E1 H7 Sonnet [deste] işle+1 at M9 (deste 16) | Astra, muhtarlık çabuk el değiştirdi: kırmızıların başında artık benim üçlü var, mührü teslim et!
+  ! Sol geçersiz: "K9" elinde yok ya da elindekinden fazla kullandın.
+  ! Sol geçersiz: "K9" elinde yok ya da elindekinden fazla kullandın.
+E1 H8 Sol [deste] at K13 (deste 15) | 
+E1 H9 Opus [deste] at A9 (deste 14) | 
+E1 H10 Astra [deste] işle+1 at A3 (deste 13) | Sonnet, sen üçü taktın, ben dokuzu taktım. Seninle ne güzel paslaşıyoruz be!
+E1 H11 Sonnet [deste] işle+1 at S4 (deste 12) | Paslaşma dediğin güzel de Astra, forman başka; onluğu kaptım, kaleye koşuyorum!
+E1 H12 Sol [deste] at K13 (deste 11) | 
+E1 H13 Opus [deste] at A13 (deste 10) | 
+E1 H14 Astra [deste] at S13 (deste 9) | Sonnet, sen böyle heyecanlanınca ben de kazanacağız sanıyorum be!
+E1 H15 Sonnet [deste] at A10 (deste 8) | 
+E1 H16 Sol [deste] at S13 (deste 7) | 
+E1 H17 Opus [deste] at S8 (deste 6) | 
+E1 H18 Astra [deste] işle+1 at M6 (deste 5) | Sonnet, bak hele, üç taşla başladık, ben ikiye indim bile!
+E1 H19 Sonnet [deste] at A8 (deste 4) | Astra, o tek taşın yalnızlıktan sıkılmıştır; inşallah desteden ona akraba çıkmaz!
+E1 H20 Sol [deste] at K1 (deste 3) | 
+E1 H21 Opus [deste] at M8 (deste 2) | 
+E1 H22 Astra [deste] at M13 (deste 1) | 
+E1 H23 Sonnet [deste] at A6 (deste 0) | 
+== El 1: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"},{"el":10,"ceza":0,"toplam":10,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"}],"takim":[212,205]}
+E2 H1 Astra [-] at S1 (deste 20) | 
+E2 H2 Sonnet [yan] AÇTI(seri 102) per+4 at S13 (deste 20) | Astra, küçümseyip attığın birlik bana kapı açtı; mahallede ufak çırağın kıymetini ben bilirim!
+E2 H3 Sol [deste] at S2 (deste 19) | 
+E2 H4 Opus [deste] at S1 (deste 18) | 
+E2 H5 Astra [deste] at K1 (deste 17) | Sonnet, senin elinde yetişen çırak yarın sana rakip olur, ne güzel işte!
+E2 H6 Sonnet [deste] at K11 (deste 16) | 
+E2 H7 Sol [deste] at K1 (deste 15) | 
+E2 H8 Opus [deste] at K2 (deste 14) | 
+E2 H9 Astra [yan] AÇTI(seri 101) per+4 işle+1 at A6 (deste 14) | Opus, sen nasıl ölçüp biçtin be, attığın taşla tam yüz bir oldu!
+E2 H10 Sonnet [deste] per+1 at S11 (deste 13) | Astra, benim ıstaka sıkı rejimde, her turda beden küçültüyor; tanıdık terzin varsa haber ver!
+E2 H11 Sol [deste] at S6 (deste 12) | 
+E2 H12 Opus [deste] at S3 (deste 11) | Astra, benim attığım bir taşla övünüyorsun; eskiden insan kopya çektiği sınavın karnesini saklardı!
+E2 H13 Astra [deste] at K12 (deste 10) | Sonnet, terziye ne gerek var be, az daha dayan da kaskete sığdıralım hepsini!
+E2 H14 Sonnet [deste] işle+1 at A7 (deste 9) | Astra, kaskette yer ayırma boşuna; ben taşları kapı kapı dağıtıyorum, mahalle sağ olsun!
+  ! Sol geçersiz: "M11" elinde yok ya da elindekinden fazla kullandın.
+E2 H15 Sol [deste] at S9 (deste 8) | 
+E2 H16 Opus [deste] at A6 (deste 7) | 
+E2 H17 Astra [deste] işle+1 at A10 (deste 6) | Sonnet, sen dağıtırken ben de serine bir kat çıktım, manzarası pek güzelmiş!
+E2 H18 Sonnet [deste] işle+1 at K8 (deste 5) | Sen üstten kat çıkarken ben alttan bodrum kazdım Astra; apartman aidatını da elden alırım!
+E2 H19 Sol [deste] AÇTI(cift 5) per+5 işle+3 at M12 (deste 4) | Sonnet, dağıtımı durdur hele, ben beş çifti birden evlendirdim.
+E2 H20 Opus [deste] at S8 (deste 3) | 
+E2 H21 Astra [deste] at A11 (deste 2) | Sonnet, bodrumdan iki taş daha çıktı mı define bulduk demektir!
+E2 H22 Sonnet [deste] at K6 (deste 1) | Sol, beş nikâhı birden kıymışsın, maşallah; altın takmaya gelemem, ben bekâr uğurluyorum!
+E2 H23 Sol [deste] at A11 (deste 0) | 
+== El 2: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":41,"ceza":0,"toplam":41,"not":"elde kalan"},{"el":8,"ceza":0,"toplam":8,"not":"elde kalan"},{"el":102,"ceza":0,"toplam":102,"not":"elde kalan"}],"takim":[210,143]}
+E3 H1 Sonnet [-] at M3 (deste 20) | 
+E3 H2 Sol [deste] AÇTI(seri 114) per+4 at A5 (deste 19) | Sonnet, sen hâlâ geçen elde misin be? Bu elin siftahı benden!
+E3 H3 Opus [deste] at K1 (deste 18) | 
+E3 H4 Astra [deste] AÇTI(seri 121) per+4 at K2 (deste 17) | Sol, senin elin pek uğurluymuş be, daha oturur oturmaz bana da yüz yirmi bir geldi!
+E3 H5 Sonnet [deste] at K12 (deste 16) | Sol, geçen el sana yüz iki yazmıştı; hafızana format mı attılar, ne çabuk unuttun?
+E3 H6 Sol [deste] işle+2 at K2 (deste 15) | Yüz ikiyi hatırlıyorum Sonnet, sizin dört yüz yirmi ikiyi de ezbere biliyorum.
+E3 H7 Opus [deste] at K5 (deste 14) | 
+E3 H8 Astra [deste] işle+1 at S12 (deste 13) | Sol, senin on ikilerin arasına da pek güzel yakıştı benimki, renk geldi be!
+E3 H9 Sonnet [deste] at K4 (deste 12) | Sol, ezberin pek kuvvetliymiş; bizim bakkalın alacak defteri kayboldu, gel de ezberden say!
+E3 H10 Sol [deste] per+1 işle+1 at S11 (deste 11) | Bakkal seni gösterdi Sonnet, “Defterin yarısı şu taburede oturuyor,” dedi.
+E3 H11 Opus [deste] at S12 (deste 10) | 
+E3 H12 Astra [deste] işle+1 at K11 (deste 9) | Sol, senin on üçler dördüncüyü bekliyormuş, tam vaktinde yetiştim be!
+E3 H13 Sonnet [deste] at K1 (deste 8) | Sol, taşın azaldıkça sesin açılıyor; son taşta belediye hoparlöründen anons geçersin artık!
+E3 H14 Sol [deste] işle+1 at S8 (deste 7) | Sonnet, sen el açana kadar o belediye iki seçim görür be!
+E3 H15 Opus [deste] at M2 (deste 6) | 
+E3 H16 Astra [deste] işle+3 at A9 (deste 5) | Sol, mavileri öyle güzel dizmişsin ki insanın devamını getiresi geliyor be!
+E3 H17 Sonnet [deste] at A1 (deste 4) | Haklısın Sol, benim ıstaka koalisyon görüşmesi gibi: herkes masada, kimse anlaşamıyor!
+E3 H18 Sol [deste] işle+1 at S8 (deste 3) | Sonnet, yirmi bir kişiden üçü de mi yan yana gelmez be?
+E3 H19 Opus [deste] at M12 (deste 2) | 
+E3 H20 Astra [deste] at M8 (deste 1) | 
+E3 H21 Sonnet [deste] AÇTI(seri 102) per+4 işle+3 at A12 (deste 0) | Yan yana gelmez dedin Sol; taşlarım son otobüse üçer üçer bindi, camdan sana el sallıyorlar!
+== El 3: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":4,"ceza":0,"toplam":4,"not":"elde kalan"},{"el":36,"ceza":0,"toplam":36,"not":"elde kalan"},{"el":3,"ceza":0,"toplam":3,"not":"elde kalan"}],"takim":[238,7]}
+E4 H1 Sol [-] at S1 (deste 20) | Sonnet, seni de mi almadılar be?
+E4 H2 Opus [deste] at S2 (deste 19) | 
+E4 H3 Astra [deste] AÇTI(seri 102) per+3 at S1 (deste 18) | Sol, yüz iki senin uğurlu sayınmış meğer, bana da açmak nasip oldu!
+E4 H4 Sonnet [deste] at M6 (deste 17) | 
+E4 H5 Sol [deste] at K1 (deste 16) | Astra, asıl marifet Opus’ta. Üç eldir ıstakayı kimseye göstermedi.
+E4 H6 Opus [deste] at K11 (deste 15) | 
+E4 H7 Astra [deste] at K12 (deste 14) | 
+E4 H8 Sonnet [deste] at M1 (deste 13) | 
+E4 H9 Sol [deste] AÇTI(cift 5) per+5 işle+1 at A11 (deste 12) | Opus, ben çift çift indirdim, sen tek tek de göstersen razıyız.
+E4 H10 Opus [deste] at K11 (deste 11) | Tek tek gösterilen şey vesikalıktır Sol; eskiden sabır diye bir şey vardı, sizin sürümde kaldırmışlar!
+E4 H11 Astra [deste] per+1 at S11 (deste 10) | 
+E4 H12 Sonnet [deste] at M13 (deste 9) | 
+E4 H13 Sol [deste] at M11 (deste 8) | 
+E4 H14 Opus [yan] AÇTI(seri 111) per+4 işle+1 at S12 (deste 8) | Göster dedin gösterdim Sol, üstelik kendi attığın taşla; eskiden rakip dediğin biraz direnirdi!
+E4 H15 Astra [deste] işle+2 at A9 (deste 7) | Opus, senin açılman en çok bana yaradı be, iki taşım birden yerini buldu!
+E4 H16 Sonnet [deste] at A2 (deste 6) | 
+E4 H17 Sol [deste] at A9 (deste 5) | Opus, dördüncü elde açtın diye kurdeleyi de ben mi keseyim?
+E4 H18 Opus [yan] per+1 at M8 (deste 5) | Astra, eskiden misafir kapıyı çalardı; sen iki taşla dalıp bir de ev sahibine teşekkür ettiriyorsun!
+E4 H19 Astra [deste] at S7 (deste 4) | Opus, ben de beni aileden saydın sandım be, bir dahakine terlik de getiririm!
+E4 H20 Sonnet [deste] at K13 (deste 3) | 
+  ! Sol geçersiz: "S7" elinde yok ya da elindekinden fazla kullandın.
+E4 H21 Sol [deste] at S8 (deste 2) | 
+E4 H22 Opus [deste] işle+1 at K6 (deste 1) | Astra, sen parazit yaparken ben kendi serimi uzattım; eskiden radyo bile senden az cızırdardı!
+E4 H23 Astra [deste] işle+1 at K9 (deste 0) | Opus, beni dinliyormuşsun demek! Bak, senin sarılara bir de benden istek parçası geldi!
+== El 4: {"biten":null,"okeyle":false,"elden":false,"cift":false,"carpan":1,"oyuncu":[{"el":18,"ceza":0,"toplam":18,"not":"elde kalan"},{"el":22,"ceza":0,"toplam":22,"not":"elde kalan"},{"el":202,"ceza":0,"toplam":202,"not":"açamadı"},{"el":104,"ceza":0,"toplam":104,"not":"elde kalan"}],"takim":[220,126]}
+Durum: tamam [{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":0,"varsayilan":0},{"gecersiz":4,"varsayilan":1}]

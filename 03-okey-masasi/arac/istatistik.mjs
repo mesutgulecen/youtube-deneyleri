@@ -1,0 +1,8 @@
+#!/usr/bin/env node
+// Maç özeti: model başına süre, token, maliyet, geçersiz hamle, kaçan açılış fırsatı ve bütün laflar.
+import { readFileSync } from 'node:fs'; import { yenidenOynat } from '../motor/mac.js'; import { enIyiPerler, ciftler } from '../motor/cozucu.js';
+const k = JSON.parse(readFileSync(process.argv[2] || 'kayit/mac-01.json', 'utf8')), r = {};
+k.adlar.forEach((a, i) => { const c = k.cagrilar.filter(x => x.oyuncu === a), t = f => c.reduce((s, x) => s + (f(x) || 0), 0), s = c.map(x => x.sure_ms).sort((a, b) => a - b); r[a] = { cagri: c.length, 'ort sn': +(t(x => x.sure_ms) / c.length / 1000).toFixed(1), 'en uzun sn': +(s.at(-1) / 1000).toFixed(1), 'toplam dk': +(t(x => x.sure_ms) / 60000).toFixed(1), 'girdi tk': t(x => x.token?.girdi), 'çıktı tk': t(x => x.token?.cikti), usd: c[0]?.maliyet_usd == null ? null : +t(x => x.maliyet_usd).toFixed(2), geçersiz: k.sayac[i].gecersiz, varsayılan: k.sayac[i].varsayilan, 'araç': t(x => x.arac?.length), 'ceza': 0, 'kaçan açma': 0 }; });
+for (const e of k.eller) { let once; yenidenOynat(e, (s, h, ara, olay) => { if (h) { const p = h.oyuncu, a = k.adlar[p]; r[a].ceza += olay.cezalar.length; const v = h.cek === 'yan' ? null : ara || once; if (v && !v.acilis[p] && !s.acilis[p] && (enIyiPerler(v, v.eller[p]).puan >= 101 || ciftler(v, v.eller[p]).length >= 5)) { r[a]['kaçan açma']++; } } once = s; }); }
+console.table(r); console.log('ulaşım hatası:', k.ulasimHatalari?.length || 0);
+k.eller.forEach(e => { console.log(`El ${e.elNo}: ${e.sonuc ? e.sonuc.oyuncu.map((o, i) => `${k.adlar[i]} ${o.toplam}`).join(', ') + ' | takım ' + e.sonuc.takim : 'sürüyor'}`); if (process.argv.includes('--laf')) e.hamleler.forEach((h, i) => h.laf && console.log(`  ${i + 1}. ${k.adlar[h.oyuncu]}: ${h.laf}`)); });
