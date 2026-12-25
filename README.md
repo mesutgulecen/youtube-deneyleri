@@ -4,4 +4,4 @@ Videolarda yaptığım yapay zekâ denemelerinin kodları. Her deney kendi klas�
 
 | No | Deney | Video |
 |----|-------|-------|
-| 01 | [Reddedildi!](01-reddedildi/) — Claude'a kendi yasaklarının oyunu | [izle](https://youtu.be/htnokUX0tUM) |
+| 01 | [Reddedildi!](01-reddedildi-game/) — Claude'a kendi yasaklarının oyunu | [izle](https://youtu.be/htnokUX0tUM) |
