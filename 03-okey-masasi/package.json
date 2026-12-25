@@ -10,5 +10,5 @@
     "video": "node arac/kaydet.mjs"
   },
   "dependencies": { "three": "^0.180.0" },
-  "devDependencies": { "puppeteer-core": "^24.0.0" }
+  "devDependencies": { "puppeteer-core": "^26.3.0" }
 }
